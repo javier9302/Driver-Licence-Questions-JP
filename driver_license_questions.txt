@@ -1,0 +1,1664 @@
+DRIVER'S LICENSE TEST - QUESTIONS AND ANSWERS
+============================================================
+T = True, F = False. Questions marked [Figure] have a figure in the app.
+
+
+############################################################
+DRIVER'S LICENSE TEST (1)
+############################################################
+
+1. Of the people who have only recently obtained a regular driver's license, only people who are not confident in their driving display the novice driver sign; people who are confident in their driving are not required to display it.
+   Answer: F
+   Explanation: New drivers (licensed for less than one year) are required to display the novice driver sign regardless of their confidence.
+
+2. When driving down a long downward slope, drivers of four-wheeled vehicles should mainly apply the foot brake and drivers of two-wheeled vehicles should mainly apply the brakes on the front and back wheels. Engine braking should be used as an auxiliary.
+   Answer: F
+   Explanation: Drivers should use mainly engine braking and apply the foot brake as an auxiliary.
+
+3. If a driver is unavoidably forced to park on an expressway because the vehicle cannot be driven due to a breakdown, etc., the driver must park on a sufficiently wide shoulder or side strip.
+   Answer: T
+   Explanation: Park the car in a place where it doesn't impede the progress of other vehicles.
+
+4. If a pedestrian is crossing at or near an intersection that has no pedestrian crossing, a vehicle must reduce its speed, slow down, stop, or take other precautions so as not to hinder the pedestrian's crossing.
+   Answer: T
+   Explanation: Drivers should consider pedestrians while driving.
+
+5. Where there is a pavement marking as shown in the figure, vehicles are permitted to proceed but must not stop within it. [Figure]
+   Answer: T
+   Explanation: This marking designates a "no stopping zone" where vehicles must not stop.
+
+6. One must not offer or recommend alcohol to someone who may drive later.
+   Answer: T
+   Explanation: It is a crime to permit driving when intoxicated.
+
+7. The necessary distance between vehicles on national expressways, assuming a dry road surface and new tires, is about 100 meters at 100 km/h.
+   Answer: T
+   Explanation: This amount of distance between vehicles is required when considering the stopping distance.
+
+8. At intersections between roads with three or more lanes in each direction (multi-lane roads) and with traffic control, if there is no indication from traffic signs, etc., general mopeds must execute a right turn using the two-step method.
+   Answer: T
+   Explanation: In multilane roads general mopeds, in principle, use the two-step right turn method for safety.
+
+9. When there are passengers getting on and off a streetcar, a driver must stop until all of the passengers or other people finish crossing the road, regardless of whether there is a safety zone or not.
+   Answer: F
+   Explanation: Vehicles may proceed at a low speed when passing a safety zone.
+
+10. On a road where there is a traffic sign as shown in the figure, large-size trucks, specified medium trucks, and special heavy equipment must travel in the leftmost lane. [Figure]
+   Answer: T
+   Explanation: They must travel in the leftmost lane, in principle.
+
+11. The use of a child seat is not required for a preschool child less than six years of age riding in the rear seat of a four-wheeled vehicle.
+   Answer: F
+   Explanation: The use of a child seat is required on the rear seat as well.
+
+12. Centrifugal force increases proportionally to the square of speed, and also increases as the radius of the curve decreases.
+   Answer: T
+   Explanation: This is a law of nature (law of physics). One must be fully aware of it when driving on a curved road.
+
+13. When a driver is being overtaken by another vehicle, it is not particularly necessary for the driver to give way in their lane, as long as he or she does not accelerate, and even if there is not enough room between his or her vehicle and the vehicle in front.
+   Answer: F
+   Explanation: Drivers should give way to the overtaking vehicle by moving over to the left as much as possible.
+
+14. The method of passing around the curve as shown in the figure is correct. [Figure]
+   Answer: F
+   Explanation: Drivers should slow down before the curve and accelerate at the end of the curve.
+
+15. Even when it looks as though there will be a head-on collision with an oncoming vehicle, the driver should not give up but should try to avoid the vehicle, even if just a little, by using the brake or steering wheel.
+   Answer: T
+   Explanation: A slow speed would result in less damage and increase the possibility of avoiding the collision.
+
+16. If a two-wheeled vehicle is being driven in a position that can be seen from a four-wheeled vehicle, it won't be overlooked by the driver of the four-wheeled vehicle.
+   Answer: F
+   Explanation: The driver of a four-wheeled vehicle might overlook a two-wheeled vehicle.
+
+17. Where there is a traffic sign as shown in the figure, vehicles loaded with cargo of a height of up to 3.3 meters from the cargo bed may proceed. [Figure]
+   Answer: F
+   Explanation: Only vehicles with a total aboveground height of up to 3.3 meters may proceed.
+
+18. Parking and stopping are permitted in tunnels with vehicular lanes.
+   Answer: F
+   Explanation: Neither parking nor stopping a vehicle is allowed in tunnels with and without vehicular lanes.
+
+19. Some pedestrians such as elderly people and children behave in an unexpected manner, so drivers must carefully observe their movements.
+   Answer: T
+   Explanation: Drivers must fully understand the characteristics of elderly people and children and prepare for an unexpected incident.
+
+20. When parking a regular motor vehicle on a general road in the daytime because of a breakdown, drivers should position an emergency warning reflector device or open the trunk or hood so that other drivers can see that the vehicle is broken down.
+   Answer: T
+   Explanation: In order to avoid traffic accidents, it is better to clearly express that the vehicle is broken down.
+
+21. When parking or stopping a regular motor vehicle on a general road at night, even if the driver positions an emergency warning reflector device at the rear of the vehicle, he or she must turn on the hazard lights, parking lights, or tail lamps.
+   Answer: F
+   Explanation: The hazard lights, parking lights, or tail lamps are not necessary when an emergency reflector device is positioned.
+
+22. The owner of a vehicle must never lend it to a person who does not have a driver's license or to a person who has been drinking alcohol, or allow it to be taken without permission by others.
+   Answer: T
+   Explanation: The vehicle owner should be responsible for automobile use.
+
+23. Where there is a traffic sign as shown in the figure, vehicles must not change lanes or pass on the side in order to overtake automobiles or general mopeds. [Figure]
+   Answer: T
+   Explanation: In a no overtaking zone, vehicles must not change lanes in order to overtake automobiles or mopeds.
+
+24. The hand signal to use when reversing is as follows: signal with the arm extended diagonally downward from the vehicle and the palm facing back, waving backward.
+   Answer: T
+   Explanation: The hand signal to be used when reversing is specified as an arm movement.
+
+25. On a downward slope, the increase in speed causes stopping distance to become longer, so drivers should allow more distance between vehicles than when on level ground.
+   Answer: T
+   Explanation: Drivers should allow more distance between vehicles, taking gravity influence (acceleration) into consideration.
+
+26. When an automatic transmission vehicle is stopped and the gear shift is in a position other than P or N, it will start to move even if the accelerator is not depressed due to the "creep" phenomenon, so the driver should engage the handbrake and firmly depress the brake pedal.
+   Answer: T
+   Explanation: This is one of the characteristics of automatic transmission vehicles. Be sure to apply the brakes when the vehicle is stopped.
+
+27. Overtaking or passing a vehicle that is displaying a novice driver or senior driver sign is prohibited.
+   Answer: F
+   Explanation: Overtaking or passing is not prohibited, but one must not pass too close to or cut in front of the vehicle.
+
+28. For traffic proceeding in the direction of the thinner arrow as shown in the figure, the meaning of the police officer's hand signal and that of the traffic signal are the same. [Figure]
+   Answer: F
+   Explanation: The meaning of the police officer's hand signal is the same as that of the red light but not the same as the arrow signal.
+
+29. The seating capacity noted on the motor vehicle inspection certificate does not include the driver.
+   Answer: F
+   Explanation: The driver is included in the seating capacity.
+
+30. While driving on a national expressway and the driver feels tired, he or she may enter a sufficiently wide side strip to rest.
+   Answer: F
+   Explanation: The side strip or shoulder of an expressway must not be used as a resting place.
+
+31. The traffic sign shown in the figure designates a bicycle crossing. [Figure]
+   Answer: F
+   Explanation: The sign designates a bicycle path or a dedicated road for bicycles.
+
+32. Cargo may not be loaded on the seats of a regular passenger vehicle.
+   Answer: F
+   Explanation: Cargo may be loaded on the seats unless it obstructs driving.
+
+33. Intersections and their vicinity are the most dangerous and accident-prone parts of the road, so in addition to paying attention to pedestrians and other vehicles, drivers must anticipate hidden dangers in places that can't be seen and proceed at as safe a speed and manner as possible.
+   Answer: T
+   Explanation: Many traffic accidents occur at intersections. Careful attention is necessary when proceeding through intersections.
+
+34. Getting a driver's license means not simply that one can drive a vehicle. One must be aware that his or her social responsibilities, such as criminal, administrative, and civil obligations, become more serious.
+   Answer: T
+   Explanation: Those who are not aware of their responsibilities in potential accidents are not qualified as a driver.
+
+35. When overtaking another vehicle on a road where the width of the left half of the road is less than 6 meters and where visibility is good, vehicles may cross the centerline into the part of the road on the right (except where prohibited by traffic signs or pavement markings).
+   Answer: T
+   Explanation: This is permitted as an exception to the general left-side drive rule.
+
+36. Traffic signs and pavement markings inform drivers of how to proceed, points requiring caution, and other details, in order to ensure that traffic flows safely and smoothly.
+   Answer: T
+   Explanation: Traffic signs and pavement markings inform drivers of speed, how to proceed, and other details in an easy-to-understand manner.
+
+37. When unavoidably forced to apply the brakes while driving at high speed, apply with several separate presses of the brake pedal, in addition to using the engine brake effectively.
+   Answer: T
+   Explanation: Sudden braking during high speed driving is dangerous because the vehicle loses control.
+
+38. On side strips as shown in the figure, light vehicles may proceed but other vehicles are not permitted to enter to park or stop. [Figure]
+   Answer: F
+   Explanation: Light vehicles may not proceed because it is a side strip for pedestrians.
+
+39. Drivers of two-wheeled vehicles may be slow to detect conditions ahead of the vehicle or dangers to the side because the movement of their viewpoint, which emphasizes the road surface, narrows their field of vision.
+   Answer: T
+   Explanation: Drivers of two-wheeled vehicles should try to widen their field of vision.
+
+40. Driving with a suspended license during the suspension period constitutes driving without a valid license.
+   Answer: T
+   Explanation: This constitutes driving without a valid license because the suspended license is temporarily invalid.
+
+41. At night when the lights of an oncoming vehicle are too bright, it is best to stare at them so as to quickly get used to their brightness.
+   Answer: F
+   Explanation: One should move his or her gaze slightly to the left so as not to be dazzled by the lights.
+
+42. When beginning to overtake a vehicle ahead, in order to finish within a short distance, a driver should move as close as possible to the vehicle and then change lanes.
+   Answer: F
+   Explanation: One should avoid moving too close to the vehicle ahead and change lanes slowly.
+
+43. Where there is a traffic sign as shown in the figure, vehicles must not cross the road in order to enter or leave a location that is off the road on the left. [Figure]
+   Answer: F
+   Explanation: It is permissible to cross the road when executing a left turn in order to enter or leave a location facing the left side.
+
+44. The correct riding posture for two-wheeled vehicles is slouching forward so that wind pressure decreases, making driving easy.
+   Answer: F
+   Explanation: Slouching too far forward is dangerous because the viewing field becomes narrow.
+
+45. When proceeding through a railway crossing, even if one train has just passed by in one direction, there may be another train approaching from the opposite direction immediately afterward. Therefore, drivers must be sure to check the safety of the opposite direction.
+   Answer: T
+   Explanation: Confirmation is necessary when proceeding through a multilane railway crossing.
+
+46. Where there is a traffic sign as shown in the figure on the road, a driver must proceed as indicated by the black arrow. [Figure]
+   Answer: F
+   Explanation: The driver must proceed as the traffic sign designates (on the left side).
+
+47. The hydroplaning phenomenon, which occurs while driving at high speed, is the wave appearing in the tire that occurs when tire pressure is low.
+   Answer: F
+   Explanation: Wave shaped ripples on the tire are called the standing wave phenomenon.
+
+48. The hand signal for slowing down is the same as that for stopping.
+   Answer: T
+   Explanation: Both slowing down and stopping are the same signal with the arm extending diagonally downward from vehicle.
+
+49. If the pressure of the front right tire is lower than that of the front left tire, the steering wheel will pull to the left.
+   Answer: F
+   Explanation: The steering wheel will pull to the right because it is pulled to the side with a lower pressure tire.
+
+50. If driving for a long period, a driver should stop driving once every two hours and have a rest.
+   Answer: T
+   Explanation: Considering the influence of fatigue, driving for two consecutive hours or longer should be avoided.
+
+51. When vehicle Ⓐ and vehicle Ⓑ are approaching an intersection that has no traffic signal and the streets are the same width, as shown in the figure, vehicle Ⓐ may not obstruct the progress of vehicle Ⓑ. [Figure]
+   Answer: F
+   Explanation: Vehicles approaching from the left have right of way, so vehicle Ⓑ may not obstruct the progress of vehicle Ⓐ.
+
+52. Because visibility is poor when it is raining, in order to avoid a head-on collision with an oncoming vehicle, it is best to approach the shoulder as close as possible and proceed.
+   Answer: F
+   Explanation: Drivers should avoid approaching the shoulder because it becomes loose and might crumble on a rainy day.
+
+53. Parking is prohibited within 5 meters of a fire hydrant, a place where firefighting equipment is stored, or a fire alarm.
+   Answer: F
+   Explanation: Parking is prohibited within 1 meter of a fire alarm.
+
+54. When executing a right turn, the automobile must initially approach the right edge of the road as closely as possible and slow down immediately inside the center point of the intersection. (Except roundabout.)
+   Answer: F
+   Explanation: Automobiles must approach the center of the road when not driving on a one-way street.
+
+55. When the traffic signal is a flashing red light, vehicles must stop or slow down.
+   Answer: F
+   Explanation: Vehicles must stop. Slowing down is not an option.
+
+56. On a road where there is a traffic sign as shown in the figure, a passenger vehicle with 10 passengers may proceed. [Figure]
+   Answer: T
+   Explanation: The traffic sign shows that the road is closed to passenger vehicles with a capacity of 11 passengers or more.
+
+57. An automobile may stop for ten minutes on a road where there is less than 3.5 meters of space between the right side of the vehicle and the right side of the road while the driver stands beside the vehicle and gives instructions for the loading of cargo.
+   Answer: T
+   Explanation: Drivers are allowed to park when loading or unloading cargo and the driver is immediately available to drive.
+
+58. The owner of an automobile (excluding two-wheeled motor vehicles) must obtain a personal parking place for it that is not on a road and is within 5 kilometers of the address or other base position from which the automobile will be used.
+   Answer: F
+   Explanation: The personal parking place must be within 2 km.
+
+59. If the driver notices that the vehicle behind is attempting to overtake the driver's own vehicle, when intending to overtake the vehicle ahead and checking for safety, he or she should give up the attempt to overtake the vehicle ahead.
+   Answer: T
+   Explanation: As dangerous overtaking is prohibited, giving up the attempt to overtake is right for safety reasons.
+
+60. The traffic sign in the figure indicates that there is a danger of animals appearing suddenly on the road. [Figure]
+   Answer: T
+   Explanation: This is a warning sign to indicate that there is a danger of animals appearing suddenly on the road.
+
+61. If drivers feel even slightly sleepy while driving at night, they should stop the vehicle in a safe location and take a nap or rest for a short time, resuming driving after they feel refreshed.
+   Answer: T
+   Explanation: One should not put up with drowsiness but should relieve drowsiness before resuming driving.
+
+62. On roads where there is a traffic sign as shown in the figure, large-size and regular motorcycles may not proceed, but general mopeds may proceed. [Figure]
+   Answer: F
+   Explanation: General mopeds may not proceed either.
+
+63. If unavoidably forced to park on an expressway due to a breakdown, the driver (and any passengers) should leave the vehicle and move to a safe location after completing the necessary measures to prevent danger.
+   Answer: T
+   Explanation: It is safer to leave the vehicle and wait somewhere else because there is a danger of a collision with a parked vehicle.
+
+64. Where there is a signboard as shown in the figure, only buses may follow the traffic signal indicated by the signboard. [Figure]
+   Answer: T
+   Explanation: The signboard is used to indicate that the signal is placed for the smooth flow of bus traffic.
+
+65. When a vehicle attempts to overtake the vehicle ahead, the vehicle ahead may not notice and begin to change to the right lane. If the driver of the overtaking vehicle senses danger, he or she may sound the horn.
+   Answer: T
+   Explanation: The horn can be used when needed to avoid danger.
+
+66. When tires wear down, the frictional resistance between the road surface and the tires decreases. Braking distance increases but reaction distance is not affected.
+   Answer: T
+   Explanation: The reaction distance has nothing to do with worn tires because the brakes don't start to operate at the reaction distance.
+
+67. If loading cargo that cannot be divided as shown in the figure, a driver need not obtain a permit from the police chief having jurisdiction over the place of departure. [Figure]
+   Answer: F
+   Explanation: A permit must be obtained because the total length extends beyond more than 1/10th of the length behind the automobile.
+
+68. An inspection sticker indicates the month and year in which the inspection was made.
+   Answer: F
+   Explanation: They indicate the next inspection timing (year, month).
+
+69. Fatigue and its effects while driving are shown most strongly in the eyes; incidences of failing to notice something or mistaking what one sees become more frequent and one's sense of judgment deteriorates.
+   Answer: T
+   Explanation: Fatigue and its effects are most evident in the eyes because of their heavy usage while driving.
+
+70. When proceeding in a place such as a tunnel or in thick fog that inhibits one's ability to see 50 meters ahead (200 meters on an expressway), the lights must be turned on, even in the daytime.
+   Answer: T
+   Explanation: The purpose of headlights is not only to maintain the range of vision but also to warn other drivers of the presence of a vehicle.
+
+71. In the situation shown in the figure, vehicle Ⓐ has entered the intersection first intending to execute a right turn. If vehicle Ⓑ proceeds straight through, vehicle Ⓐ must wait inside the intersection until it passes, but if vehicle Ⓑ is executing a left turn, vehicle Ⓐ may go ahead and execute a right turn. [Figure]
+   Answer: F
+   Explanation: Vehicles executing right turns must not obstruct the progress of oncoming straight-through traffic and vehicles executing left turns.
+
+72. At intersections with a traffic signal but no stop line, the correct position to stop is immediately before the traffic signal.
+   Answer: F
+   Explanation: Vehicles should stop immediately before the intersection, not immediately before the traffic signal.
+
+73. Vehicles other than large-size trucks loaded with cargo may not use the slower traffic lane of an expressway.
+   Answer: F
+   Explanation: Any vehicles that cannot satisfy the minimum speed limit are allowed to use it.
+
+74. The traffic sign shown in the figure designates a national expressway or a motorway. [Figure]
+   Answer: T
+   Explanation: This is a sign designating motor vehicles only, and is placed on a national expressway or a motorway.
+
+75. When a vehicle collides with an object at rest, if it can decrease its speed to half, the kinetic energy at the time of impact will be just about one-quarter of that generated when speed is not decreased.
+   Answer: T
+   Explanation: The kinetic energy at the time of a collision is proportional to the square of its speed. 1/2 x 1/2 = 1/4.
+
+76. When the hand brake of a four-wheeled vehicle is pulled all the way, there should not be any room to pull it further.
+   Answer: F
+   Explanation: There should be room to pull it further. Otherwise the brake doesn't operate well.
+
+77. The traffic sign shown in the figure warns drivers that the shoulder crumbles easily. [Figure]
+   Answer: F
+   Explanation: This sign warns of falling rocks.
+
+78. When the brake is applied in response to danger, there is about 1 second of reaction time until the brake begins to take effect, so drivers must take this into consideration when driving.
+   Answer: T
+   Explanation: Drivers should be aware of reaction time while driving so as to react safely should danger arise.
+
+79. Corners are places where overtaking is prohibited and drivers must slow down.
+   Answer: T
+   Explanation: Corners are dangerous locations where drivers must not overtake others and must slow down.
+
+80. If an emergency vehicle is at or near an intersection, vehicles must clear the intersection, move to the left side of the road, and come to a stop (except for on one-way streets).
+   Answer: T
+   Explanation: Vehicles must let the emergency vehicle proceed in any direction at an intersection.
+
+81. The motor vehicle inspection certificate and a compulsory automobile liability insurance form (including a mutual relief system insurance certificate) are important documents, so in order to prevent loss or theft when driving one's automobile, it is best to store them carefully in one's home separately from the vehicle.
+   Answer: F
+   Explanation: One must keep them in the vehicle while driving.
+
+82. Caution is required when a two-wheeled vehicle passes a four-wheeled vehicle, because the two-wheeled vehicle may enter the blind spot of the four-wheeled vehicle and its driver may not be aware of the existence of the two-wheeled vehicle.
+   Answer: T
+   Explanation: A two-wheeled vehicle tends to be overlooked in the blind spot of the rearview mirror of a four-wheeled vehicle.
+
+83. On bad road surfaces such as mud or gravel, it is easy for the steering wheel to pull or the tires to slip, so the driver should reduce speed in advance and must not suddenly accelerate, brake, or swerve.
+   Answer: T
+   Explanation: Sudden operations are dangerous and should be avoided, particularly on bad road surfaces.
+
+84. In the situation shown in the figure, when vehicle Ⓐ passes the point indicated by Ⓧ, it must slow down. [Figure]
+   Answer: F
+   Explanation: Vehicle Ⓐ doesn't have to slow down because it has the right of way.
+
+85. If a little coolant or oil is leaking under the vehicle, that is not a mechanical breakdown, so the vehicle may be driven.
+   Answer: F
+   Explanation: The leakage of coolant or oil is a mechanical breakdown that requires repair.
+
+86. When the road is congested, automobiles and general mopeds may enter the side strip and proceed.
+   Answer: F
+   Explanation: Automobiles and mopeds may not enter the side strip or the sidewalk.
+
+87. When vehicles are proceeding in succession, if vehicles ahead are stopped at an intersection or railway crossing, or slowing down, vehicles must not take this opportunity to cut in on the clearance between vehicles or cross in front of them.
+   Answer: T
+   Explanation: One should respect the state of the traffic and try to drive in an orderly manner.
+
+88. When the driver of a two-wheeled vehicle intends to proceed straight through an intersection, drivers of oncoming four-wheeled vehicles making right turns may make mistakes in judgment about distance or speed, so the driver of the two-wheeled vehicle must pay attention to the movement of the four-wheeled vehicles.
+   Answer: T
+   Explanation: The distance to and speed of two-wheeled vehicles tend to be misjudged because they are small in size.
+
+89. Because visibility is significantly worse at night than in the daytime, pedestrians, cyclists, and others become difficult to see and may be detected late, so drivers must drive at a speed lower than that at which they would drive on the same road in the daytime.
+   Answer: T
+   Explanation: It would be dangerous to not drive at a lower speed because the bright area radiated by the headlights is limited.
+
+90. When entering a roadside garage, it is best to enter as indicated by the arrows as shown in the figure. [Figure]
+   Answer: T
+   Explanation: Consider nuisances to other traffic and safety for pulling out next time when parking in a garage.
+
+------------------------------------------------------------
+DANGER PREDICTION PROBLEMS (1)
+(2 points each - all three statements must be correct)
+------------------------------------------------------------
+
+Problem 1. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) I don't think the kindergarten bus will start moving yet, so I'll cross over into the lane of oncoming traffic and keep driving just as I am now.
+       Answer: F
+   (2) I don't think any of the children will dash out into the street because there is an adult with them, so I'll keep driving at this speed.
+       Answer: F
+   (3) There might be children crossing in front of the kindergarten bus, so I'll sound my horn and keep driving.
+       Answer: F
+   Explanation: The driver should slow down and pass through in preparation for children who might run onto the street.
+
+Problem 2. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) I think the moped will notice my vehicle approaching and stop in front of the parked vehicle to yield the road, so I'll keep driving just as I am now.
+       Answer: F
+   (2) The moped might move in front of my vehicle, so I'll follow it until we pass beside the parked vehicle.
+       Answer: T
+   (3) There don't seem to be any oncoming vehicles, so I'll accelerate and overtake the moped and the parked vehicle in one move.
+       Answer: F
+   Explanation: The driver should not overtake the moped in anticipation of its lane change.
+
+Problem 3. You are driving along at 25 km/h. What kinds of things should you be careful of?
+   (1) The pedestrians might not have noticed my vehicle approaching, so I'll reduce my speed and observe their movements.
+       Answer: T
+   (2) I'll reduce my speed so that I won't splash the pedestrians with water or mud when I pass them.
+       Answer: T
+   (3) The children on the right are playing and might dash out in front of my vehicle, so I'll drive at a speed at which I can stop at any time.
+       Answer: T
+   Explanation: The driver should reduce speed and watch for the movement of pedestrians.
+
+Problem 4. You are driving along at 35 km/h. Because of construction, the road is covered with steel plates. What kinds of things should you be careful of?
+   (1) Construction workers might come out suddenly from the construction site on the left, so I'll reduce my speed and watch out as I drive.
+       Answer: T
+   (2) The surface of the wet steel plates is extremely slippery, so I'll reduce my speed in advance and maintain the distance between my vehicle and the vehicle ahead so that I won't have to brake suddenly.
+       Answer: T
+   (3) Rain impedes visibility, making it difficult to see the conditions ahead, so I'll drive up close to the vehicle in front of me.
+       Answer: F
+   Explanation: The driver should reduce speed and maintain a sufficient distance from the vehicle ahead.
+
+Problem 5. While you are driving on an expressway at 80 km/h, the hazard lights of the vehicle ahead begin to flash. What kinds of things should you be careful of?
+   (1) The vehicle ahead might suddenly reduce its speed and I'll hit it, so I'll apply the brakes suddenly.
+       Answer: F
+   (2) I think the vehicle ahead is having a malfunction and will pull over to the left to stop, so I'll quickly change lanes into the overtaking lane.
+       Answer: F
+   (3) If I apply the brakes suddenly I might be hit by the vehicle behind me, so to warn the driver I'll turn on my hazard lights and apply the brake with several separate presses of the brake pedal.
+       Answer: T
+   Explanation: The driver should not approach the vehicle driving ahead because it will reduce speed due to congestion.
+
+
+############################################################
+DRIVER'S LICENSE TEST (2)
+############################################################
+
+1. Where there is a traffic sign as shown in the figure, vehicles other than regular bicycles may not proceed. [Figure]
+   Answer: T
+   Explanation: This is a sign to designate a dedicated road for regular bicycles, etc. and pedestrians, etc. Access by regular bicycles is permitted.
+
+2. On the main through lanes of national expressways with two or more vehicular lanes, trailers must use the leftmost lane.
+   Answer: T
+   Explanation: Lane usage is designated for safe and smooth traffic.
+
+3. The frictional resistance between tires and the road surface has a strong relationship to reaction distance.
+   Answer: F
+   Explanation: It has a relationship to braking distance but not to reaction distance.
+
+4. When a local bus is stopped at a bus stop and indicating its intention to enter traffic, vehicles approaching from behind must not obstruct its progress, unless not blocking the bus would require them to brake or swerve suddenly.
+   Answer: T
+   Explanation: Vehicles should not obstruct the progress of a local bus to ensure its smooth operation.
+
+5. The pavement marking shown in the figure indicates that a pedestrian crossing or bicycle crossing is ahead. [Figure]
+   Answer: T
+   Explanation: The marking gives drivers advance information that a pedestrian crossing or bicycle crossing is ahead in order to attract their attention.
+
+6. It is advisable to check carefully around a stopped vehicle, including across the roof and under the vehicle, in order to be prepared for people who might emerge unexpectedly from behind it.
+   Answer: T
+   Explanation: It is possible to recognize people earlier by finding their head across the roof or their legs under the vehicle.
+
+7. When leaving a main through lane, reduce speed sufficiently while in the main through lane before entering the deceleration lane.
+   Answer: F
+   Explanation: It is dangerous to reduce speed too much in the main through lane. Reduce speed sufficiently after entering the deceleration lane.
+
+8. According to the pavement markings shown in the figure, even if separate lanes for traffic proceeding in different directions are designated at an intersection, vehicles may proceed in another lane if an emergency vehicle is approaching or if it is unavoidable due to road construction, etc. [Figure]
+   Answer: T
+   Explanation: This is permitted when one yields the road to approaching emergency vehicles or the road is under construction, etc.
+
+9. When passing oncoming traffic on mountain roads, the vehicle going uphill should give way to the vehicle going downhill.
+   Answer: F
+   Explanation: It is driving etiquette that the vehicle going downhill gives way to the vehicle going uphill because the former can proceed more easily than the latter.
+
+10. When a police officer holds a lamp straight up, this lamp signal has the same meaning as a yellow light for traffic proceeding in all directions.
+   Answer: F
+   Explanation: This action has the same meaning as a red light for traffic approaching the front or back of the police officer.
+
+11. When driving a two-wheeled vehicle past a vehicle stopped in congested traffic, the driver should take care because a pedestrian may appear unexpectedly from behind the stopped vehicle or a door of the vehicle may suddenly open.
+   Answer: T
+   Explanation: The driver should not carelessly pass the side of vehicles stopped in congested traffic.
+
+12. The traffic sign shown in the figure indicates that a push-button type traffic signal is ahead. [Figure]
+   Answer: F
+   Explanation: The sign does not only indicate a push-button type.
+
+13. When choosing a two-wheeled vehicle, one must select a model appropriate for his or her body size. Even if he or she is confident of his or her strength, it is dangerous to suddenly try to ride a large vehicle.
+   Answer: T
+   Explanation: It is better to start out with a smaller vehicle even if the driver is confident of their physical strength.
+
+14. Large vehicles have a large wheelbase differential and there is also a blind spot (from the viewpoint of the driver) at the left rear, so drivers must be careful to avoid cutting off pedestrians or cyclists who may be proceeding on the left side of the vehicle.
+   Answer: T
+   Explanation: Drivers must fully understand their driving characteristics before driving large vehicles.
+
+15. When towing a broken-down vehicle using a towing rope, the distance between vehicles must be 5 meters or less and a red cloth with an area of 0.3 square meters or more must be attached to the center of the rope.
+   Answer: F
+   Explanation: Attach a white cloth not a red cloth.
+
+16. When passing an oncoming vehicle at night, the driver should dim the headlights or change their angle to point down so that they are not too bright for the oncoming vehicle, but when driving directly behind another vehicle, this is not necessary.
+   Answer: F
+   Explanation: The driver should change the angle of their headlights to point down so as not to be too bright for the driver of the vehicle ahead.
+
+17. Driving at the same speed, the braking distance of a vehicle is less when loaded with heavy cargo than when loaded with light cargo.
+   Answer: F
+   Explanation: The braking distance increases when the vehicle is loaded with heavy cargo because of its large inertia force.
+
+18. The traffic sign shown in the figure designates that vehicles may park if the road is at least 6 meters wide. [Figure]
+   Answer: F
+   Explanation: The sign designates that vehicles may not park unless they leave an open space of 6 meters or more to the right of the vehicle.
+
+19. Roads must not be used as personal parking places for automobiles.
+   Answer: T
+   Explanation: Drivers should not appropriate roads for their personal use. Doing so also causes trouble to other traffic.
+
+20. On the main through lanes of expressways, crossing and U-turns are prohibited, but reversing the minimum necessary distance is permitted.
+   Answer: F
+   Explanation: Reversing is also prohibited regardless of distance.
+
+21. When driving in fog, snowstorms or similar conditions, turn on fog lamps and headlights early, use the centerline, guard rail, and tail lamps of vehicles ahead as a guide, reduce speed, and if necessary sound the horn.
+   Answer: T
+   Explanation: Invisibility is the most dangerous factor when driving. Pay the utmost attention to safety.
+
+22. In a lane where there is a traffic sign as shown in the figure, regular motor vehicles may proceed at 8:00 p.m. [Figure]
+   Answer: T
+   Explanation: Vehicles may not proceed between 7:00 a.m. and 9:00 a.m. but may proceed if it is 8:00 p.m.
+
+23. A general moped executing a two-step right turn must keep its right turn signal on until it has proceeded straight ahead to the place at which it turns right.
+   Answer: T
+   Explanation: A moped should inform other traffic early of the two-step right turn.
+
+24. When checking the chain of a two-wheeled vehicle by pressing the middle of the chain with one's finger, there should be no slack and it should be tight.
+   Answer: F
+   Explanation: The chain requires a proper amount of slack.
+
+25. When there is a side strip designated by a single white line, a vehicle may enter the side strip to stop and park if there is 0.75 meters or more of space on the left side of the vehicle.
+   Answer: T
+   Explanation: Vehicles may enter the side strip to stop or park only if it is wide enough to leave 0.75 meters or more space.
+
+26. In the situation shown in the figure, vehicle Ⓐ must not overtake vehicle Ⓑ, even if it is safe ahead and to the rear. [Figure]
+   Answer: F
+   Explanation: Vehicle A may overtake vehicle B if it is safe because the road they are traveling on has right of way.
+
+27. On a snow-covered road, the wheel prints made by previous vehicles are extremely slick, so drivers must avoid the prints as much as possible.
+   Answer: F
+   Explanation: It is safer and easier to drive on the ruts made by previous vehicles.
+
+28. Daily checks include not only those performed when the vehicle is stopped, but also those performed during driving.
+   Answer: T
+   Explanation: Brake effectiveness and engine performances are also checked during driving.
+
+29. If travel plans put undue strain on the driver or vehicle, the driver's care may be lacking, his or her attention may be reduced, and he or she may tend to drive too fast without noticing. Drivers should allow for leeway when making travel plans.
+   Answer: T
+   Explanation: Hastiness and impatience deprive the driver of calmness, leading to accidents.
+
+30. At an intersection where there is a signboard as shown in the figure, automobiles and general mopeds may turn left even if the signal is yellow or red, but specified small mopeds or light vehicles may not. [Figure]
+   Answer: F
+   Explanation: Specified small mopeds and light vehicles may also turn left.
+
+31. When driving at night, even with the headlights on one cannot see far away, so it is advisable to train one's eyes immediately to the front of the vehicle.
+   Answer: F
+   Explanation: Drivers should try to train their eyes on a point as far away as possible to detect potential danger as soon as possible.
+
+32. The length of cargo loaded onto a regular truck may be up to 1.2 times the length of the vehicle.
+   Answer: T
+   Explanation: Cargo may be loaded up to the length of the vehicle + 2/10 of the length of the vehicle.
+
+33. When starting a four-wheeled vehicle on an uphill slope, use the parking brake as much as possible so as not to roll back.
+   Answer: T
+   Explanation: It is necessary to be considerate so as not to cause trouble to vehicles driving behind.
+
+34. Drivers must take care that passengers do not open the doors carelessly.
+   Answer: T
+   Explanation: Drivers must be responsible for the safety of passengers.
+
+35. Vehicles crossing a sidewalk or side strip in order to enter or leave a roadside gas station must stop immediately before the sidewalk or side strip if there are pedestrians, but if no pedestrians are present, vehicles may slow down and proceed.
+   Answer: F
+   Explanation: Vehicles must stop immediately before the sidewalk or side strip even if there are no pedestrians.
+
+36. Close objects become more difficult to see when driving at 60 km/h than when driving at 30 km/h.
+   Answer: T
+   Explanation: The faster one drives, the more difficult it is to see close objects.
+
+37. Where there is a pavement marking as shown in the figure, vehicles traveling in lane A must not change lanes into lane B. [Figure]
+   Answer: F
+   Explanation: Vehicles must not change lanes from B into A, but may change lanes from A to B.
+
+38. Overtaking is prohibited along steep downward slopes, but not steep upward slopes.
+   Answer: T
+   Explanation: Overtaking is not prohibited along steep upward slopes because some vehicles are not able to maintain the required speed.
+
+39. The appropriate time to signal a left or right turn to exit the road is 30 meters before reaching the point where the turn will be made.
+   Answer: T
+   Explanation: The appropriate time to signal a left or right turn is designated to be 30 meters before reaching the point identified to make the turn.
+
+40. The engine oil level must be kept within the range indicated on the oil level gauge (between F and L).
+   Answer: T
+   Explanation: The engine oil level must not be too high or too low.
+
+41. Using a mobile phone or looking at the screen of a car navigation system while driving is distracting and can lead to an accident, so drivers must not engage in these activities.
+   Answer: T
+   Explanation: Inappropriate usage tends to delay reaction to danger and may cause accidents.
+
+42. If there is a person crossing a pedestrian crossing, but he or she stops when a vehicle approaches, the vehicle may continue to proceed as before.
+   Answer: F
+   Explanation: A vehicle must not force a pedestrian to sense danger but stop to give way to him or her.
+
+43. When moving into traffic from the edge of the road, it is not particularly necessary to signal if the driver makes sure there is no vehicle approaching from the rear.
+   Answer: F
+   Explanation: It is necessary to signal a lane change because the driver is changing lanes to the right.
+
+44. When intending to overtake another vehicle, a vehicle should reduce the clearance between it and the vehicle to be overtaken as much as possible in order to avoid a head-on collision with an oncoming vehicle.
+   Answer: F
+   Explanation: The driver must ensure that there is a safe passing clearance in order not to hit the side of the vehicle to be overtaken.
+
+45. Drivers of vehicles with a malfunctioning steering wheel or brakes must slow down and take care while driving.
+   Answer: F
+   Explanation: One must not drive vehicles with such dangerous malfunctions until they are repaired.
+
+46. At the railway crossings where visibility is good, vehicles may slow down and proceed if safety can be ascertained.
+   Answer: F
+   Explanation: Vehicles must stop to ensure safety even if the visibility is good.
+
+47. On a road where there is a traffic sign as shown in the figure, general mopeds must not exceed a speed of 30 km/h. [Figure]
+   Answer: T
+   Explanation: General mopeds must not exceed the maximum speed designated for their vehicle types in the Road Traffic Law Enforcement Ordinance, even if the indicated speed limit is 50 km/h.
+
+48. Two people may not ride a general moped at one time.
+   Answer: T
+   Explanation: No persons other than a driver may ride a general moped.
+
+49. When small children walking unattended, senior citizens, people with physical disabilities, or others with difficulty walking are passing, drivers must slow down or stop to allow them to pass safely.
+   Answer: T
+   Explanation: Extra care must be taken because they might not be aware of the vehicles.
+
+50. When the signal ahead is a red light and a green arrow pointing to the left at the same time, automobiles and general mopeds may proceed in the direction indicated by the arrow, but light vehicles may not proceed.
+   Answer: F
+   Explanation: Light vehicles may also execute a left turn when the green arrow points to the left.
+
+51. At an intersection where there is a pavement marking as shown in the figure, an automobile making a right turn must slow down outside the center of the intersection. [Figure]
+   Answer: F
+   Explanation: Vehicles should follow the arrow and slow down inside the center of the intersection and then proceed.
+
+52. Overtaking a regular motor vehicle that is attempting to overtake a general moped is not prohibited double overtaking.
+   Answer: T
+   Explanation: Vehicles are subject to double overtaking, excluding general mopeds.
+
+53. Changing lanes unnecessarily creates a nuisance for drivers further behind, and can lead to accidents. Therefore, vehicles must remain in the same lane as they proceed as much as possible.
+   Answer: T
+   Explanation: Vehicles should not change lanes unnecessarily for safe and smooth traffic flow.
+
+54. If an automatic transmission vehicle's engine stalls and will not turn over, it can be moved by putting the gear shift in D and using the starter motor as an emergency measure.
+   Answer: F
+   Explanation: Automatic transmission vehicles cannot move by using the starter motor.
+
+55. The main through lane is the part of an expressway for ordinary high-speed traffic (not including acceleration lanes, deceleration lanes, slower traffic lanes, side strips, and road shoulders).
+   Answer: T
+   Explanation: The main through lanes refer to the lanes of an expressway in which traffic normally flows and overtakes.
+
+56. When it rains, pedestrians pay attention to their footing and their field of vision is blocked by rain gear, so they may not notice the approach of a vehicle. Therefore, drivers must pay careful attention to their movements.
+   Answer: T
+   Explanation: One should drive considerately from the viewpoint of pedestrians.
+
+57. If a cross street is a road with right of way or it is wider, a vehicle must slow down and, depending on the situation, it may have to stop so as not to obstruct the progress of vehicles proceeding on the cross street.
+   Answer: T
+   Explanation: One should not obey the rules superficially but should ensure safety for oneself.
+
+58. Where there is a traffic sign as shown in the figure, only regular motor vehicles are allowed to drive on streetcar tracks. [Figure]
+   Answer: F
+   Explanation: Not only regular motor vehicles but also all automobiles are allowed to drive on streetcar tracks.
+
+59. Parking is prohibited within 3 meters of the entrance to a garage, but the owner of the garage or related persons may park in front of a garage.
+   Answer: F
+   Explanation: Even the owner of the garage or related persons may not park in front of a garage.
+
+60. Two-wheeled vehicles are often overlooked by the drivers of four-wheeled vehicles, so when riding a two-wheeled vehicle, wear bright colored clothes and a helmet that are highly visible.
+   Answer: T
+   Explanation: High visibility leads to the protection of two-wheeled vehicle drivers.
+
+61. On a road where there is a traffic sign as shown in the figure, general mopeds may not proceed but large or regular motorcycles may proceed regardless of engine displacement. [Figure]
+   Answer: F
+   Explanation: Regular motorcycles with engine displacement of 125 cc or less may not proceed.
+
+62. When overtaking a streetcar on a road where there are rails in the center, vehicles must pass on the right side.
+   Answer: F
+   Explanation: Vehicles must pass on the left side when there are rails in the center.
+
+63. Driver's license and equivalent may be renewed within the period of time; starting two months prior to the birthday that is prior to the expiration date of the term of validity, up to the expiration date itself.
+   Answer: F
+   Explanation: A driver's license may be renewed one month prior to the birthday that is prior to the expiration date of the term of validity.
+
+64. In the situation shown in the figure, vehicle Ⓐ may cross to the right to a minimum extent and overtake vehicle Ⓑ. [Figure]
+   Answer: F
+   Explanation: Vehicle A may not cross to the right in order to overtake vehicle B unless the width is less than 6 meters (e.g. 5.99 meters or less).
+
+65. In the main through lanes of motorways with no maximum speed limit indicated, the designated maximum speed for regular motor vehicles is 60 km/h.
+   Answer: T
+   Explanation: The maximum speed on motorways is the same as on general roads when no maximum speed limit is indicated.
+
+66. Overtaking is prohibited at a pedestrian crossing or bicycle crossing or within 30 meters before one, but passing is not prohibited.
+   Answer: F
+   Explanation: Passing is also prohibited because passing in these areas is highly dangerous.
+
+67. The hand signal shown in the figure is the signal for slowing down or stopping. [Figure]
+   Answer: T
+   Explanation: It is the method used to indicate slowing down or stopping with the left hand.
+
+68. When depressing the brake pedal of a four-wheeled vehicle all the way, it is best if there is a little space between the pedal and the floorboard (pedal reserve distance).
+   Answer: F
+   Explanation: The brake doesn't function well and it is dangerous when there is little space between the pedal and the floorboard.
+
+69. Driving while one is feeling uneasy, is extremely tired, or is in poor physical condition can lead to accidents. Drivers should not drive in these circumstances.
+   Answer: T
+   Explanation: It is better not to drive in these circumstances because the driver cannot concentrate on driving.
+
+70. On a road where the left side is less than 6 meters wide and the centerline is a solid yellow line, vehicles may not cross the line to enter the right-hand part of the road for the purpose of overtaking.
+   Answer: T
+   Explanation: Vehicles may not cross the yellow centerline to enter the right-hand part of the road for the purpose of overtaking.
+
+71. Carrying cargo in the cargo bed in such a manner that it obstructs a clear view of the vehicle's direction indicators, tail lamps, brake lights, license plate, etc. is permitted if a person to observe the cargo rides along.
+   Answer: F
+   Explanation: Driving under such conditions is dangerous and should be avoided even if a person to observe the cargo rides along.
+
+72. There are only two types of traffic signs of the shape shown in the figure: "slow down" and "stop." [Figure]
+   Answer: T
+   Explanation: Traffic signs are made to be easily identified by shapes and colors.
+
+73. Stopping and parking are prohibited inside railway crossings and areas within 10 meters of the front or rear edge of a railway crossing.
+   Answer: T
+   Explanation: Stopping and parking are prohibited to avoid congestion or accidents around railroad crossings.
+
+74. Automobiles must be covered by compulsory automobile liability insurance or mutual relief system insurance, but mopeds need not be.
+   Answer: F
+   Explanation: Mopeds also need to be covered by insurance.
+
+75. When parking or stopping a regular motor vehicle on an ordinary road without road illumination at night, the driver must turn on the hazard lights, parking lights, or tail lamps, or display an emergency warning reflector device, so that other drivers can see that his or her automobile is stopped or parked.
+   Answer: T
+   Explanation: Stopping and parking on the road at night is dangerous. Display something conspicuous, when stopping or parking.
+
+76. When passing around a curve it is advisable to reduce speed just before the curve and enter it slowly, and then gradually accelerate slightly before completing the turn around the curve.
+   Answer: T
+   Explanation: This is a useful method for passing around a curve readily and safely.
+
+77. In places where crossing and U-turns are prohibited by traffic signs or pavement markings, driving in reverse is also prohibited.
+   Answer: F
+   Explanation: Driving in reverse is not prohibited.
+
+78. The maximum speed limit for regular motor vehicles with an engine displacement of 660 cc or less in the main through lanes of national expressways is 80 km/h.
+   Answer: F
+   Explanation: The maximum speed limit for regular motor vehicles is 100 km/h (excluding three-wheeled vehicles and towing vehicles).
+
+79. Passing too close to or cutting in front of a regular vehicle that is displaying a sign indicating a novice driver, senior driver, or physically disabled driver is prohibited, but there are no such regulations relating to a regular vehicle displaying a learner driver sign.
+   Answer: F
+   Explanation: Passing too close to or cutting in front of a vehicle displaying a learner driver sign is also prohibited.
+
+80. When the lights of an oncoming vehicle are too bright, it is advisable not to stare but rather to move one's gaze ahead somewhat to the left.
+   Answer: T
+   Explanation: If a driver stares at the lights, he or she will be dazzled and blinded. So it is advisable to move one's gaze to the left ahead.
+
+81. When driving a two-wheeled vehicle in the summer, the driver should wear cool garments such as short-sleeved shirts and shorts.
+   Answer: F
+   Explanation: Drivers should wear clothing that reduces the exposure of their skin even if it is in the heat of summer in order to minimize injuries in case they fall off the vehicle.
+
+82. When a police officer holds his or her arms straight out to the sides horizontally, this has the same meaning as a red light for traffic proceeding toward the front or back of the officer.
+   Answer: T
+   Explanation: For traffic proceeding parallel to the police officer's outstretched arms, this action has the same meaning as a green light, and for traffic proceeding toward the front or back of the police officer, it has the same meaning as a red light.
+
+83. The traffic sign shown in the figure designates a bicycle path or a dedicated road for bicycles. [Figure]
+   Answer: F
+   Explanation: This sign designates a bicycle crossing.
+
+84. Automotive emissions contain harmful gases such as carbon monoxide, hydrocarbons, and nitrogen oxides, and are a source of air pollution.
+   Answer: T
+   Explanation: Drivers should perform maintenance checks in order to reduce emission of harmful gases as much as possible.
+
+85. Automatic transmission vehicles never need to change the position of the gear shift from D (drive) while driving, even on long or steep downward slopes.
+   Answer: F
+   Explanation: Driving on long or steep downward slopes would be dangerous unless the position of the gear shift is in L or 2.
+
+86. A maximum speed limit is designated on national expressways, so even when it is raining or the weather is bad, the driver must drive as quickly as possible.
+   Answer: F
+   Explanation: The driver is not forced to drive at a high speed. If dangerous, he or she may even drive below the minimum speed.
+
+87. Colliding with a concrete wall at 60 km/h has the same impact force as falling from a height of about 14 meters (a five-story building).
+   Answer: T
+   Explanation: The numerical value can be calculated from the physical formula.
+
+88. When drivers are unavoidably forced by an earthquake to leave their vehicle on the road and move to a safe location, they should pull over to the left and park, stop the engine, and leave the key in the ignition or in a visible location (such as the driver's seat). Drivers of four-wheeled vehicles should close the windows and leave the doors unlocked.
+   Answer: T
+   Explanation: Drivers should leave their vehicle ready to be moved immediately if it impedes the progress of emergency vehicles.
+
+89. Vehicles must slow down at intersections with poor visibility to the left or right (excluding controlled intersections equipped with traffic signals, etc. and cases where the driver is proceeding on a road with the right of way), but depending on traffic conditions, it may be necessary to stop.
+   Answer: T
+   Explanation: Drivers should not superficially obey the rules, but should proactively ensure safety.
+
+90. When driving a regular motor vehicle, if the vehicle cannot be driven further on an expressway due to a breakdown, etc. the driver must place an emergency warning reflector device to the rear of the vehicle. At night (or during the day when visibility is 200 meters or less), in addition to putting out an emergency warning reflector device the driver must also turn on the hazard lights, parking lights, or tail lamps.
+   Answer: T
+   Explanation: The driver must display something highly visible to other traffic approaching at a high speed.
+
+------------------------------------------------------------
+DANGER PREDICTION PROBLEMS (2)
+(2 points each - all three statements must be correct)
+------------------------------------------------------------
+
+Problem 1. You are driving along at 15 km/h. When you are turning left at an intersection where the light for pedestrians has begun to flash, what kinds of things should you be careful of?
+   (1) The cyclist might cross recklessly, so I'll stop before the crosswalk and see what happens.
+       Answer: T
+   (2) If I stop suddenly I might be hit by the vehicle behind me, so to warn the driver I'll apply the brake with several separate presses of the brake pedal.
+       Answer: T
+   (3) The bicycle is still far away and I think I can complete the left turn before it gets near, so I'll hurry and turn left.
+       Answer: F
+   Explanation: The driver should apply the brakes early instead of braking suddenly.
+
+Problem 2. You are driving along at 30 km/h. What kinds of things should you be careful of?
+   (1) I think if I hurry I can pass the pedestrians before the oncoming vehicle gets near, so I'll increase my speed and keep driving.
+       Answer: F
+   (2) The child might dash out in front of my vehicle, so I'll sound my horn and keep driving.
+       Answer: F
+   (3) It would be better to pass the oncoming vehicle before passing the pedestrians, so I'll reduce my speed, move to the left, and stop.
+       Answer: T
+   Explanation: The driver should wait until the oncoming vehicle passes, and pass the side of pedestrians.
+
+Problem 3. You are driving along at 30 km/h. What kinds of things should you be careful of?
+   (1) The cyclist and the children may not have noticed my vehicle approaching, so to be prepared for any sudden movements I'll reduce my speed so that I can stop at any time.
+       Answer: T
+   (2) It would be dangerous to pass the bicycle and the children at the same time, so while I have the chance I'll accelerate and overtake the bicycle.
+       Answer: F
+   (3) If I keep driving as I am now I won't be able to respond to any sudden movements of the cyclist or children, so I'll reduce my speed and maintain a distance behind the bicycle until I pass the children.
+       Answer: T
+   Explanation: The driver should slow down and proceed by passing one at a time.
+
+Problem 4. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) The vehicle ahead will probably take a long time turning left, so I'll move to the far right of my lane and partly enter the next lane by crossing the center line.
+       Answer: F
+   (2) The vehicle ahead will turn left immediately, so I'll keep driving at this speed.
+       Answer: F
+   (3) Even after the vehicle ahead turns left its cargo might remain in my lane, so I'll reduce my speed and maintain vehicle distance.
+       Answer: T
+   Explanation: The driver should keep enough distance from the vehicle ahead in order not to collide with the projected load.
+
+Problem 5. You are driving along at 30 km/h. What kinds of things should you be careful of?
+   (1) It would be dangerous to suddenly swerve away from an oncoming vehicle, so I'll drive as closely as possible to the left edge of the road.
+       Answer: F
+   (2) Where other vehicles have passed the snow is packed and slippery, so I'll drive where the soft snow has accumulated.
+       Answer: F
+   (3) My vehicle has studless tires and tire chains, so I'll drive just as I would in regular road conditions.
+       Answer: F
+   Explanation: The driver should keep enough distance from the vehicle ahead and drive on the ruts made by previous vehicles.
+
+
+############################################################
+DRIVER'S LICENSE TEST (3)
+############################################################
+
+1. When turning the steering wheel while traveling around a corner or curve, if speed increases three times centrifugal force increases six times.
+   Answer: F
+   Explanation: Centrifugal force is proportional to the square of speed. When speed increases three times, its centrifugal force increase nine times.
+
+2. The three auxiliary signs shown in the figure express the same meaning. [Figure]
+   Answer: F
+   Explanation: The left sign designates the start while the middle and the right signs designate the end of the traffic regulation.
+
+3. When driving at high speed for a long period of time one's ability to judge speed becomes dulled and there is a tendency to drive faster than one realizes. For this reason, it is a good idea to check the speedometer from time to time.
+   Answer: T
+   Explanation: A driver should not rely on his or her intuition but check the speedometer.
+
+4. A person who obtains a large vehicle driver's license may drive medium vehicles, quasi-medium vehicles, regular motor vehicles, special heavy equipment, special light equipment, and general mopeds in addition to large vehicles.
+   Answer: F
+   Explanation: Driving special heavy equipment with a large vehicle license is not allowed.
+
+5. When brakes are used frequently, such as on long downward slopes, the brake drums and brake linings heat up, bubbles form in the brake fluid, and the brakes may not work properly, so drivers should use engine braking appropriately.
+   Answer: T
+   Explanation: One should avoid applying the brakes too frequently. It is too late when bubbles occur in the brake fluid (vapor lock).
+
+6. The pavement marking shown in the figure designates the end of a no U-turn zone. [Figure]
+   Answer: T
+   Explanation: The left marking designates the end of the traffic regulations. In this case it means the end of the prohibition on U-turns.
+
+7. When proceeding through a railway crossing behind another vehicle, there is no need to bring the vehicle to a complete stop if safety can be ascertained.
+   Answer: F
+   Explanation: The driver must still bring the vehicle to a complete stop and check for safety before proceeding.
+
+8. If the road surface is wet from rain and the vehicle's tires are worn, the stopping distance may increase to as much as twice what it would have been if the road surface were dry and the tires in good condition.
+   Answer: T
+   Explanation: Road surface conditions and worn tires strongly influence the stopping distance.
+
+9. When making a right turn from a one-way street, an automobile must initially approach the center of the road and proceed inside the center point of the intersection while slowing down. (Except roundabout.)
+   Answer: F
+   Explanation: In order to make a right turn from a one-way street, a driver should initially approach the right edge of the road.
+
+10. Bicycles may not use side strips as shown in the figure. [Figure]
+   Answer: T
+   Explanation: Bicycles may not proceed because it is a side strip for pedestrians.
+
+11. Drivers of four-wheeled vehicles perceive two-wheeled vehicles to be closer and moving at a faster speed than they actually are.
+   Answer: F
+   Explanation: The distance to and speed of two-wheeled vehicles tend to be misjudged because they are small in size.
+
+12. If pedestrians are splashed with mud or water, it is the responsibility of the driver, even if the driver is slowing down.
+   Answer: T
+   Explanation: It is the responsibility of the driver to take precautions to prevent splashing mud or water on others as the vehicle passes.
+
+13. When towing a broken-down vehicle using a rope, the person at the wheel of the vehicle being towed is not required to hold a license.
+   Answer: F
+   Explanation: The person at the wheel of the vehicle being towed must hold a license that qualifies him or her to drive that type of vehicle.
+
+14. When moving to the right-side lane and about to start overtaking, the driver should pay particular attention to traffic ahead and if he or she feels even a little uneasy, it is better not to begin overtaking.
+   Answer: T
+   Explanation: Overtaking is dangerous. One should avoid overtaking if there is even a little uncertainty.
+
+15. The traffic sign shown in the figure designates that the lane may be used by regular vehicles, even in heavy traffic, if no local buses can be seen ahead or to the rear. [Figure]
+   Answer: F
+   Explanation: Regular vehicles in heavy traffic may not use the lane because traffic congestion may prevent them from immediately leaving the lane if a local bus approaches.
+
+16. Where the vehicular lane is marked off by a yellow line, vehicles must not cross the yellow line to change lanes, even if an emergency vehicle is approaching.
+   Answer: F
+   Explanation: Vehicles may cross the yellow line to change lanes and yield the road to an approaching emergency vehicle.
+
+17. In the situation shown in the figure, the regular motor vehicle must yield the road to the streetcar. [Figure]
+   Answer: F
+   Explanation: The vehicle on the wider street has right of way. (If the cross street is the same width, the vehicle may not obstruct the progress of the streetcar.)
+
+18. The level of battery fluid does not decrease, so there is no need to check it.
+   Answer: F
+   Explanation: It is necessary to check the level of battery fluid because it decreases due to natural evaporation.
+
+19. When getting into a vehicle, the driver should check that there is no one in front or behind the vehicle and that there are no children under the vehicle.
+   Answer: T
+   Explanation: A driver should check these areas before getting into a vehicle because they become blind spots once the driver gets inside.
+
+20. Overtaking is prohibited in tunnels whether there is a vehicular lane or not.
+   Answer: F
+   Explanation: Overtaking in tunnels is only prohibited when there are no vehicular lanes.
+
+21. Stopping is permitted within 10 meters of the signboard (marker post) of a bus stop or streetcar stop, even during business hours if it is to let passengers get in or out.
+   Answer: F
+   Explanation: Stopping or parking is not permitted in this area during business hours. One should not stop even to let passengers get in and out of the vehicle.
+
+22. In a vehicle with hydraulic brakes, if the brake pedal gradually becomes lower when it is pressed strongly, this indicates that brake fluid is leaking, which is a dangerous condition.
+   Answer: T
+   Explanation: If functioning normally, the brake pedal will not become lower even when it is depressed strongly.
+
+23. If a vehicle's center of gravity becomes high and it leans to one side it is likely to turn over, so cargo must be loaded as low as possible and distributed to the left and right rather than on one side.
+   Answer: T
+   Explanation: The vehicle would not be stable unless the center of gravity is low and evenly balanced in the middle of the vehicle.
+
+24. The maximum permitted cargo height for regular motor vehicles (excluding three-wheeled vehicles and vehicles with an engine displacement of 660 cc or less) is, in principle, 3.8 meters from the cargo bed.
+   Answer: F
+   Explanation: Maximum permitted cargo height is 3.8 meters from the ground, not from the cargo bed.
+
+25. Changing lanes or moving alongside an automobile or moped in order to overtake is prohibited at or within 30 meters before an intersection (excluding intersections of roads with right of way), railway crossing, pedestrian crossing, or bicycle crossing.
+   Answer: T
+   Explanation: These areas are all extremely dangerous places. Overtaking is prohibited in these areas because it requires acceleration.
+
+26. In a time-limited parking zone where there is a traffic sign as shown in the figure, vehicles are not permitted to park for more than 1 hour between 8:00 a.m. and 8:00 p.m. after the driver has operated a parking meter or been issued a parking ticket. [Figure]
+   Answer: T
+   Explanation: The sign designates that vehicles may park up to 60 minutes between 8:00 a.m. and 8:00 p.m.
+
+27. Forgetting to turn off a signal confuses other drivers and increases the chance of an accident, so after completing an action a driver must stop signaling as soon as possible.
+   Answer: T
+   Explanation: Turning on a signal is to signal an action. The driver should stop the signal immediately after completing the action.
+
+28. When intending to overtake on a road with vehicular lanes, a driver must use the vehicular lane immediately to the right of the lane he or she is currently driving in.
+   Answer: T
+   Explanation: Drivers should overtake in a manner not to disturb other traffic flows.
+
+29. When a tire is punctured while the vehicle is in motion, the driver should not apply the brakes in panic, but rather should first grip the steering wheel firmly, keep the vehicle body straight, ease up on the accelerator to reduce speed, and then stop by gently applying the brakes.
+   Answer: T
+   Explanation: Applying the brakes in a rush would be dangerous because the steering wheel is swerved further.
+
+30. The two traffic signs shown in the figure express the same meaning for all vehicles moving in the direction facing the signs. [Figure]
+   Answer: T
+   Explanation: They are signs to designate "closed to all vehicles" and "no entry for vehicles" respectively, expressing the same meaning for all vehicles moving in the direction facing the signs.
+
+31. It is not true that all medicines are unsuitable for one who intends to drive, but it is best not to drive after taking medicine that causes drowsiness.
+   Answer: T
+   Explanation: Drivers should check the effect of medication. (Cold medicines tend to cause drowsiness.)
+
+32. Driving on expressways is comparatively less tiring for drivers because they do not need to watch out for pedestrians or traffic signals, so it is enough to rest once every 4 hours.
+   Answer: F
+   Explanation: It is not enough to rest once every 4 hours because driving on expressways causes tired eyes and psychological fatigue.
+
+33. When visibility is poor, such as when it is raining or at night, it is best to approach the vehicle ahead more closely than one would in clear weather or during the day in order to see it better.
+   Answer: F
+   Explanation: Maintain a sufficient distance between vehicles and pay attention to the brake lights of the vehicles ahead while driving.
+
+34. Where there is a pavement marking as shown in the figure, drivers should not accelerate or overtake. [Figure]
+   Answer: T
+   Explanation: Drivers should not accelerate or overtake because a pedestrian crossing, etc. is ahead.
+
+35. Drivers should use signals when intending to slow down or stop.
+   Answer: T
+   Explanation: Depressing the brake pedal causes the vehicle's brake lights to light up, serving as a signal.
+
+36. When stopping on the shoulder of an expressway after a breakdown during the day, drivers of regular motor vehicles do not need to place an emergency warning reflector device as long as they turn on the hazard lights.
+   Answer: F
+   Explanation: Drivers must place an emergency warning reflector device to the rear of the stopped automobile on expressways.
+
+37. When intending to turn right at an intersection as shown in the figure where traffic signal Ⓐ is green but traffic signal Ⓑ is red, the driver must stop inside the intersection and wait until traffic signal Ⓑ turns green. [Figure]
+   Answer: F
+   Explanation: When traffic signal Ⓐ is green, it is not necessary to wait until traffic signal Ⓑ turns green.
+
+38. Any clothing is permitted when driving a vehicle as long as one is not naked.
+   Answer: F
+   Explanation: It is better to wear light clothing that will not impair the ability to control the vehicle.
+
+39. Stopping distance becomes longer if it is raining or the driver is tired, so it is necessary to lengthen the distance between vehicles.
+   Answer: T
+   Explanation: This is necessary because the reaction distance or braking distance may be increased.
+
+40. Drivers of four-wheeled vehicles tend to disregard two-wheeled vehicles.
+   Answer: T
+   Explanation: Drivers of four-wheeled vehicles tend to disregard two-wheeled vehicles with small bodies.
+
+41. To overtake, drivers should signal using their direction indicators and then, gently change lanes while accelerating.
+   Answer: T
+   Explanation: Drivers should start signaling three seconds before changing lanes and move gradually and avoid suddenly turning the steering wheel.
+
+42. A vehicle overtaking another vehicle may pass on the left side if there is sufficient space on the left side of the vehicle ahead.
+   Answer: F
+   Explanation: Drivers must pass, in principle, on the right side of a vehicle when overtaking it.
+
+43. It is more difficult to see at night than during the day, but there is less traffic, the roads are less crowded, and it is less dangerous at night, so it is not necessary to drive at a lower speed than during the day.
+   Answer: F
+   Explanation: One should drive at a lower speed at night than during the day because it tends to take more time to detect pedestrians and bicycles.
+
+44. Driving while exceeding the seating capacity or loading restrictions noted on the motor vehicle inspection certificate can interfere with driving functions and may cause traffic accidents.
+   Answer: T
+   Explanation: The seating capacity and loading restrictions are designated for the purpose of driving safety and stability.
+
+45. Optional insurance coverage causes drivers to become complacent, making accidents likely to occur, so it is best not to purchase optional insurance.
+   Answer: F
+   Explanation: Accidents are not caused intentionally. Drivers should prepare for emergencies and purchase optional insurance.
+
+46. When a general moped is executing a right turn at an intersection where there are two lanes in each direction and there are no traffic signs indicating the appropriate method for executing right turns, the general moped must initially approach the intersection close to the center of the road and slow down just inside the center point of the intersection.
+   Answer: T
+   Explanation: A moped may use, in principle, the same method as automobiles to execute right turns at an intersection where there are two lanes in each direction.
+
+47. A passenger vehicle with a seating capacity of 5 people may carry, in addition to the driver, 1 adult and 4 children under 12 years of age.
+   Answer: T
+   Explanation: This is within the seating capacity since three children under 12 years of age are counted as two adults.
+
+48. Children become absorbed in things that catch their attention and may dash out onto the road suddenly, so drivers must pay special attention when driving in areas where children are present.
+   Answer: T
+   Explanation: Drivers must prepare themselves for unexpected behavior by understanding the characteristics of children.
+
+49. When a vehicle's rear wheels slip sideways to the right, it is best to turn the steering wheel to the left.
+   Answer: F
+   Explanation: The driver should turn the steering wheel to the right because it is necessary to turn it to the direction where the wheels slip sideways.
+
+50. Where there is a traffic sign as shown in the figure, vehicles must turn left. [Figure]
+   Answer: T
+   Explanation: The sign designates that vehicles can only turn left (proceeding straight and turning right are prohibited).
+
+51. Parking and stopping are prohibited near the top of an uphill slope or on a steep downhill slope, but not on a steep uphill slope.
+   Answer: F
+   Explanation: Parking and stopping are prohibited on a steep uphill slope, too.
+
+52. Driving a vehicle that produces noise because of a malfunctioning muffler or excessive smoke is not permitted, as it may disturb other people.
+   Answer: T
+   Explanation: Exhaust gas is harmful. Vehicles emitting excessive smoke are not properly serviced.
+
+53. When direction indicator lights are difficult to see, at sunset or other times, it is best to also use a hand signal that corresponds to the direction indicator operation.
+   Answer: T
+   Explanation: It is best to use a hand signal as well to clarify the meaning of a signal.
+
+54. At the point where the main through lanes merge with traffic as shown in the figure, vehicle Ⓐ must not impede the progress of vehicle Ⓑ. [Figure]
+   Answer: F
+   Explanation: Vehicle Ⓐ is on the main through lane with the right of way. Vehicle Ⓑ must not impede the progress of vehicle Ⓐ.
+
+55. When checking tires, check the tire pressure and tread depth and make sure that there are no cracks or any other damage, nails, stones, or any other foreign objects lodged in the tire, or abnormal wear.
+   Answer: T
+   Explanation: Checking these items is necessary because they may cause flat tires or influence the braking distance.
+
+56. Just after starting or while the air conditioner is operating, the engine revolutions of automatic vehicles are high and jack-rabbit starts may occur, so drivers should be careful.
+   Answer: T
+   Explanation: This is an important precaution item when driving automatic transmission vehicles.
+
+57. Should a vehicle become immobilized inside a railway crossing due to a breakdown or similar, it is important for the driver to notify a train driver immediately and then move the vehicle promptly out of the crossing.
+   Answer: T
+   Explanation: It is necessary that action be taken in order to prevent accidents at a railway crossing.
+
+58. Vehicles crossing a sidewalk or side strip must stop immediately before the sidewalk or side strip and take care not to impede the flow of pedestrian traffic, whether or not any pedestrians are present.
+   Answer: T
+   Explanation: Vehicles must stop immediately before the sidewalk or side strip regardless of the presence of pedestrians.
+
+59. The novice driver sign, which drivers who have been driving less than one year on a regular driver's license are required to display, may be affixed to either the front or rear of the vehicle.
+   Answer: F
+   Explanation: The novice driver sign must be affixed to both the front and rear of the vehicle.
+
+60. When passing oncoming traffic on narrow roads that have a cliff on one side with a dangerous drop, the vehicle on the side opposite from the cliff side should stop initially and allow the vehicle on the cliff side to go ahead.
+   Answer: F
+   Explanation: The vehicle on the cliff side is in more danger. It should stop initially and allow the oncoming traffic to pass.
+
+61. Where there is a pavement marking as shown in the figure, neither vehicle Ⓐ nor vehicle Ⓑ may enter the right side of the road for the purpose of overtaking. [Figure]
+   Answer: T
+   Explanation: The yellow centerline indicates the same meaning whether there are one or two lines. Entering the right-hand part of the road for the purpose of overtaking is prohibited.
+
+62. The designated maximum speed for large vehicles on general roads is 60 km/h for both passenger vehicles and trucks.
+   Answer: T
+   Explanation: The maximum speed on general roads is 60 km/h for both large passenger vehicles and large-size trucks.
+
+63. If the hand signals of police officers or traffic wardens disagree with traffic signals, drivers should obey the traffic signals.
+   Answer: F
+   Explanation: Drivers should obey the hand signals of police officers or traffic wardens.
+
+64. An important point about driving safety is to know one's own personality and habits and drive in a way takes them into consideration.
+   Answer: T
+   Explanation: Drivers should become aware of their own personality and habits in order to drive safely.
+
+65. On a sharp curve where there is a pavement marking as shown in the figure, vehicles may enter the right side of the road and proceed but there may be oncoming traffic, so drivers must be careful. [Figure]
+   Answer: T
+   Explanation: Drivers should pay extra care not to collide head-on with oncoming traffic.
+
+66. When driving an automobile past a safety zone, drivers must slow down whether or not pedestrians are present.
+   Answer: F
+   Explanation: Drivers don't have to slow down unless pedestrians are present.
+
+67. If a truck traveling several vehicles ahead suddenly changes lanes or stops, it is best to think that something has happened ahead.
+   Answer: T
+   Explanation: This kind of prediction creates composure for driving operations.
+
+68. If an accident occurs but the injury to those in the other vehicle is slight or the drivers of both vehicles can reach an agreement, it is not necessary to report the accident to the police.
+   Answer: F
+   Explanation: Drivers must report accidents to the police. Otherwise, insurance may not be claimed because the necessary written traffic accident testimony is not obtained.
+
+69. At night, when approaching intersections or curves with poor visibility, a driver should use the high beams or flash them to warn other drivers or pedestrians of the approach of the vehicle.
+   Answer: T
+   Explanation: Drivers should effectively utilize the headlights at night or when visibility is poor.
+
+70. In an intersection between roads with three lanes in each direction where the traffic signal is a red light and a green arrow pointing right, regular motor vehicles may proceed in the direction indicated by the arrow but mopeds may not proceed.
+   Answer: T
+   Explanation: At an intersection between roads with three lanes in each direction, mopeds should use the two-step method to execute a right turn. They may not proceed in the direction indicated by the arrow.
+
+71. Driving continuously at high speed with tires that are under inflated causes the dangerous "standing wave" phenomenon, so when driving at high speed, it is necessary to inflate the tires to a slightly higher pressure than that specified.
+   Answer: T
+   Explanation: This phenomenon may cause tires to burst. One should pay particular attention to the tire pressure.
+
+72. Where there is a traffic sign as shown in the figure, vehicles may park on the far side (behind) the traffic sign, but not on this side (in front) of the traffic sign. [Figure]
+   Answer: T
+   Explanation: The sign designates the end of a "no parking zone," so vehicles may park on the far side.
+
+73. Eyesight deteriorates when suddenly entering a dark place from a bright place, but does not change when entering a bright place from a dark place.
+   Answer: F
+   Explanation: Eyesight also deteriorates due to dazzle when entering a bright place from a dark place.
+
+74. If an emergency vehicle is approaching on a one-way street that is not near an intersection, vehicles may give way to the emergency vehicle by moving to the right side of the road depending on the circumstances.
+   Answer: T
+   Explanation: Vehicles should move to the right side to give way to the emergency vehicle if moving to the left could impede its progress.
+
+75. When driving at night, it is necessary to pay particular attention to the tail lamps and brake lights of the vehicle ahead.
+   Answer: T
+   Explanation: There is little information available at night, but the brake lights of vehicles ahead can provide information.
+
+76. On a road where there is a traffic sign as shown in the figure, all types of vehicles may proceed, but they must slow down when pedestrians are present. [Figure]
+   Answer: F
+   Explanation: Only designated vehicles or vehicles that obtain permission from the chief of police may proceed.
+
+77. On curves in mountain roads or similar, it is necessary while driving to anticipate that oncoming vehicles may cross the centerline.
+   Answer: T
+   Explanation: It is necessary to anticipate reckless drivers while driving.
+
+78. If a traffic accident occurs, the driver should move the vehicle to a safe place out of the way and turn off the engine to prevent interference with other traffic so that no follow-on accidents occur.
+   Answer: T
+   Explanation: This is an important measure and it is the drivers' responsibility to prevent follow-on accidents.
+
+79. If vehicles are traveling in a group, they must not engage in behavior that presents a danger to others or disturbs them, such as zigzagging or cutting off other vehicles.
+   Answer: T
+   Explanation: Drivers who present a danger to others or disturb them should refrain from driving.
+
+80. There is no difference between points to note when riding double on a large-size motorcycle, regular motorcycle, or when riding single.
+   Answer: F
+   Explanation: There are differences in actions to take when riding double, such as drivers needing to make the same movement as their passenger.
+
+81. Operating a two-wheeled vehicle requires the skills of maintaining stability with one's body while driving and not losing stability when stopping, which differ from the skills required for driving four-wheeled vehicles.
+   Answer: T
+   Explanation: It is necessary to maintain balance with one's body and the vehicle in unity while proceeding.
+
+82. When driving on snow-covered roads, etc., a vehicle may slip or slide even when it is equipped with tire chains or snow tires, so it should maintain a sufficient vehicle distance, reduce its speed, and absolutely avoid sudden braking or swerving.
+   Answer: T
+   Explanation: These are basic precautions when driving on snow-covered roads. A dangerous situation may arise if they are not observed.
+
+83. A driver approaching a pedestrian crossing where another vehicle is stopped immediately before it may slow down and proceed if he or she does not see any pedestrians attempting to cross.
+   Answer: F
+   Explanation: A driver must stop immediately before a pedestrian crossing, not slow down.
+
+84. The maximum speed for large-size trucks and specified medium trucks on the main through lanes of national expressways is 90 km/h.
+   Answer: T
+   Explanation: The maximum speed for large-size trucks and specified medium trucks is 90 km/h.
+
+85. The correct driving posture for riders of two-wheeled vehicles is with knees apart and toes pointed out.
+   Answer: F
+   Explanation: A rider should press the knees against the fuel tank with the toes facing forward.
+
+86. Steel plates used in a construction site or similar become extremely slippery when wet, so drivers should sufficiently reduce speed before proceeding to avoid the necessity for sudden braking.
+   Answer: T
+   Explanation: It is safer to reduce speed before proceeding in bad conditions.
+
+87. Drivers must not think only of their own convenience, but rather must not disturb people living alongside the road by making unnecessary noise.
+   Answer: T
+   Explanation: Drivers should avoid disturbing people living alongside the road, and think from other people's viewpoint.
+
+88. To apply the brakes when riding a two-wheeled vehicle, it is best to maintain the vehicle body perpendicular to the road, prevent the steering wheel from turning, and apply the brakes to the front and rear wheels simultaneously while engaging in engine braking.
+   Answer: T
+   Explanation: This is an effective way to prevent sliding or flipping over.
+
+89. Where there is a signboard that has a blue arrow pointing to the left on a white background at the left edge of a road or on a traffic signal, vehicles may turn left while watching out for surrounding traffic such as pedestrians, even if the signal ahead is red or yellow.
+   Answer: T
+   Explanation: The signboard indicates "left turn permitted," so vehicles may turn left while watching out for surrounding traffic.
+
+90. The pavement marking shown in the figure designates that vehicles on the street have the right of way (and that vehicles at the upcoming intersection must yield to them). [Figure]
+   Answer: F
+   Explanation: The marking designates that vehicles on the cross street at the upcoming intersection have the right of way.
+
+------------------------------------------------------------
+DANGER PREDICTION PROBLEMS (3)
+(2 points each - all three statements must be correct)
+------------------------------------------------------------
+
+Problem 1. You are driving along at 70 km/h. When you leave the main through lane, what kinds of things should you be careful of?
+   (1) Continuing at this speed would be too fast and dangerous, so I'll reduce speed all at once before entering the decelerating lane.
+       Answer: F
+   (2) If I reduce speed suddenly in the main through lane, I might be rear-ended by the vehicle following me, so I'll enter the decelerating lane and then gradually reduce speed.
+       Answer: T
+   (3) After entering the decelerating lane, I won't rely on instinct but rather will check the speedometer as I reduce speed to ensure I am doing it correctly.
+       Answer: T
+   Explanation: It is dangerous to reduce speed suddenly in a main through lane. The driver should use the deceleration lane.
+
+Problem 2. You are driving along at 50 km/h. What kinds of things should you be careful of?
+   (1) If I fail to negotiate the curve I might hit the guardrail, so I'll drive near the center line.
+       Answer: F
+   (2) An oncoming vehicle might cross over the center line, so I'll sound my horn to warn any approaching drivers and continue traveling at this speed.
+       Answer: F
+   (3) The view is limited and I can't see around the curve, so I'll reduce speed and travel near the left of the road.
+       Answer: T
+   Explanation: The driver should reduce speed sufficiently before the curve and proceed along the left edge of the road.
+
+Problem 3. You are driving along at 30 km/h. When turning right at the intersection, what kinds of things should you be careful of?
+   (1) I think the four-wheeled vehicle ahead will turn left ahead of the pedestrians on the pedestrian crossing, so I'll keep driving just as I am now.
+       Answer: F
+   (2) The moped might approach the four-wheeled vehicle turning left and move to the right of it, so I'll reduce speed and watch how it moves.
+       Answer: T
+   (3) I think if the four-wheeled vehicle stops the moped will stop behind it, so I'll move to the right and turn right.
+       Answer: F
+   Explanation: The driver should predict that the moped might change lanes, and reduce speed to avoid approaching it.
+
+Problem 4. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) When the bicycle gets near the pedestrians it might move onto the roadway, so I'll reduce speed and proceed with caution.
+       Answer: T
+   (2) When the bicycle gets near the pedestrians it might move onto the roadway, so I'll move into the lane of oncoming traffic and proceed.
+       Answer: F
+   (3) I'll sound my horn to warn the bicycle not to move into the roadway and keep driving just as I am now.
+       Answer: F
+   Explanation: The driver should predict that the bicycle might enter the lane, and pay attention to its movement.
+
+Problem 5. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) The surface of bridges freeze easily, so to avoid slipping I'll reduce speed before reaching the bridge.
+       Answer: T
+   (2) I don't see any oncoming vehicles and there isn't anything particularly dangerous, so I'll keep driving at this speed.
+       Answer: F
+   (3) I might slip on the bridge, so I'll reduce speed and avoid braking or swerving suddenly.
+       Answer: T
+   Explanation: The driver should reduce speed on the bridge because its surface tends to freeze.
+
+
+############################################################
+DRIVER'S LICENSE TEST (4)
+############################################################
+
+1. When moving into the lane to the right while traveling straight ahead, a driver should signal 30 meters before reaching the point at which he or she intends to change lanes.
+   Answer: F
+   Explanation: Start signaling three seconds before changing lanes.
+
+2. Where there is a yellow pavement marking on the sidewalk as shown in the figure, vehicles may stop to allow people to get out. [Figure]
+   Answer: T
+   Explanation: The marking indicates that vehicles must not park, but may stop.
+
+3. Holders of regular first-class licenses may not drive for the purpose of operating a taxi or other chauffeured vehicle, but may drive for the purpose of returning the vehicle without carrying passengers.
+   Answer: T
+   Explanation: First-class license holders can drive a taxi or chauffeured vehicle if this is to return the vehicle and does not involve carrying passengers.
+
+4. For regular trucks with an engine displacement of 660 cc, cargo may be loaded up to a height of 2.5 meters above the ground.
+   Answer: T
+   Explanation: Heights up to 2.5 meters are allowed because the body of regular motor vehicles with a total engine displacement of 660 cc or less is small.
+
+5. When the road surface is dry, drivers of two-wheeled vehicles should apply the rear wheel brakes rather forcefully, but when it is slippery, they should apply the front wheel brakes rather forcefully.
+   Answer: F
+   Explanation: On a dry road surface, the front wheel brakes should be applied forcefully, and on a slippery road surface, the rear wheel brakes should be applied forcefully.
+
+6. Where there is a side strip as shown in the figure, special specified small mopeds or light vehicles may not proceed. [Figure]
+   Answer: F
+   Explanation: The marking designates no parking or stopping side strips, but specified small mopeds and light vehicles may proceed on this part of the road.
+
+7. One may dismount from a two-wheeled vehicle and push it along while walking on a sidewalk or pedestrian crossing even with the engine running.
+   Answer: F
+   Explanation: A two-wheeled vehicle is not allowed to use sidewalks and pedestrian crossings unless it is pushed by hand with its engine turned off.
+
+8. Suddenly swerving from the left lane into the right-turn lane is extremely dangerous, so when drivers of large-size or regular motorcycles change lanes in order to turn right on a wide street, they should move to the right-turn lane gradually and sufficiently in advance of the intersection.
+   Answer: T
+   Explanation: Moving suddenly from the left lane for a right turn is dangerous not only for oneself but also for other traffic.
+
+9. When planning to drive on an expressway, drivers should pay particular attention to prior inspections to ensure that they are not forced to stop on the expressway due to insufficient fuel or coolant, low engine oil, etc.
+   Answer: T
+   Explanation: It is dangerous to stop on an expressway due to a mechanical breakdown. Drivers must carry out a thorough vehicle inspection before traveling on an expressway.
+
+10. The "maximum speed limit" traffic sign is a regulatory sign and the "no stopping zone" pavement marking is a designation marking.
+   Answer: F
+   Explanation: The no stopping zone pavement marking is a regulatory marking.
+
+11. To start the engine of an automatic transmission vehicle, the driver should engage the handbrake, check that the gear shift is in the P position, and depress the brake pedal.
+   Answer: T
+   Explanation: This is an important precaution for starting the engine of an automatic transmission vehicle.
+
+12. Where there is a traffic sign as shown in the figure, vehicles may overtake the vehicle in front of them if they do not enter the right side of the road. [Figure]
+   Answer: T
+   Explanation: This is not a "no overtaking" sign. Vehicles may overtake the vehicle in front provided that they do not enter the right side of the road.
+
+13. Traffic accidents are the responsibility of the driver who caused the accident only, and not at all the responsibility of the person who lent the vehicle.
+   Answer: F
+   Explanation: The lender of vehicles may also be held accountable.
+
+14. Overtaking is prohibited at a pedestrian crossing or bicycle crossing or within 30 meters before and after one.
+   Answer: F
+   Explanation: Overtaking is prohibited within 30 meters before a pedestrian crossing or bicycle crossing, but not after one.
+
+15. Where there is a sign as shown in the figure, vehicles traveling in the lanes indicated by B or C may continue in their designated lanes even if emergency vehicles are approaching from behind. They do not need to change lanes. [Figure]
+   Answer: F
+   Explanation: When yielding the road to emergency vehicles, drivers do not need to follow the designated lanes.
+
+16. When approaching the rear of a streetcar stopped at a streetcar stop where there is no safety zone but no people are getting on or off, drivers may slow down and proceed regardless of the space between their vehicle and the streetcar.
+   Answer: F
+   Explanation: Drivers must stop behind the streetcar and wait unless the space between their vehicle and the streetcar is 1.5 meters or more.
+
+17. When executing a reverse, drivers must signal when intending to reverse.
+   Answer: T
+   Explanation: Drivers should activate the reversing lights by shifting into reverse gear or signal when intending to reverse.
+
+18. When a police officer is holding both of his or her arms straight up vertically at an intersection, this has the same meaning as a red light for traffic crossing the path of traffic proceeding parallel to the stance of the police officer.
+   Answer: T
+   Explanation: For the traffic proceeding towards the front or back of the police officer, this hand signal has the same meaning as a red light.
+
+19. If a four-wheeled vehicle's engine stalls or won't start inside a railway crossing, intersection, or similar, the driver should move the vehicle by shifting to a low gear and using the starter motor without depressing the clutch pedal as an emergency measure. (This does not apply to automatic transmission vehicles or manual transmission vehicles equipped with a clutch start switch.)
+   Answer: T
+   Explanation: It is best to perform this method at a railway crossing after notifying train drivers.
+
+20. The traffic sign shown in the figure indicates the centerline, which is not necessarily located in the physical center of the road. [Figure]
+   Answer: T
+   Explanation: The centerline may not be located in the physical center of the road, or the position of the centerline may change depending on the time of day.
+
+21. If a traffic accident occurs, regardless of the cause, a driver should first stop the vehicle, assist anyone who is injured, and take appropriate measures to prevent follow-on accidents.
+   Answer: T
+   Explanation: These are basic measures and a driver's duty when an accident occurs.
+
+22. People who have held a regular motorcycle license for less than one year must not drive a regular motorcycle while carrying a second passenger.
+   Answer: T
+   Explanation: Inexperienced beginner riders driving a regular motorcycle while carrying a second passenger is extremely dangerous and is prohibited.
+
+23. To calculate the seating capacity of an automobile, count two children under 12 years of age as one adult.
+   Answer: F
+   Explanation: Three children under 12 years of age are counted as two adults to calculate seating capacity.
+
+24. Drivers cannot drive safely if they do not have a reliable awareness of information about road and traffic conditions. Most information can be obtained through observation, so sight is the most important of all human senses when driving.
+   Answer: T
+   Explanation: It is impossible to drive without sight. Sight is the most important of all human senses when driving.
+
+25. If an emergency vehicle is approaching a location other than near an intersection and a driver yields the road by moving to the left side of the road, it is not absolutely necessary for the driver to come to a stop (except for on one-way streets).
+   Answer: T
+   Explanation: In a location not near an intersection, vehicles may yield the road to approaching emergency vehicles by moving to the left side of the road.
+
+26. At an intersection that has no traffic control as shown in the figure, the regular motor vehicle approaching from the left of the general moped has the right of way. [Figure]
+   Answer: F
+   Explanation: The wider street has the right of way, so the general moped may proceed through the intersection before the regular motor vehicle.
+
+27. The braking effect of engine braking is greater in high gears than in low gears.
+   Answer: F
+   Explanation: The braking effect is greater in low gears.
+
+28. Road surface and tire condition are closely related to frictional force and have a significant effect on stopping distance.
+   Answer: T
+   Explanation: If the road surface is wet or the vehicle's tires are worn, the braking distance may increase due to less friction.
+
+29. If the foot brake of a four-wheeled vehicle fails on a downward slope, pulling the handbrake will not have any effect, so the only way to stop is to allow the wheels to drop down into the ditch along the mountain-side of the road or into the sand at the side of the road, etc.
+   Answer: F
+   Explanation: Pulling the hand brake may be effective.
+
+30. Vehicles cannot stop instantly, so drivers should drive at a speed that constantly takes into account reaction distance and braking distance.
+   Answer: T
+   Explanation: Since the stopping distance becomes greater as the speed increases, drivers must be aware of the stopping distance.
+
+31. If a regular motor vehicle is unavoidably forced to stop and park on an expressway due to a breakdown, etc. at night, the driver need not turn on the hazard lights, parking lights, or tail lamps if he or she puts out an emergency warning reflector device.
+   Answer: F
+   Explanation: In addition to putting out an emergency warning reflector device the driver must turn on the hazard lights, etc.
+
+32. On a road where there is a traffic sign as shown in the figure, drivers who have obtained the permission of the police chief may proceed, but they must slow down whether there are any pedestrians or not. [Figure]
+   Answer: T
+   Explanation: They are pedestrian walkways, so even drivers whose vehicles are permitted to drive there must slow down and exercise special care regarding pedestrians.
+
+33. Vehicles may not stop on the left side of a safety zone or within 10 meters of the front or rear left side of a safety zone, even to let passengers get in or out.
+   Answer: T
+   Explanation: Neither parking nor stopping a vehicle is allowed in this location because it is very dangerous.
+
+34. The pavement marking shown in the figure designates an exclusive lane for bicycles. [Figure]
+   Answer: F
+   Explanation: This marking designates a bicycle crossing lane.
+
+35. When a vehicle slips on a rainy day after the brakes are applied, the driver should think that the brakes are not working properly and apply them forcefully once more.
+   Answer: F
+   Explanation: This action is dangerous and may result in further skidding. The driver should avoid pressing the brake pedal forcefully.
+
+36. When there is an obstacle on the road ahead and vehicles will pass one another near it, the vehicle that can pass that point first has right of way.
+   Answer: F
+   Explanation: This situation would be dangerous if one vehicle tried to be first to pass it. The vehicle with an obstacle on its side of the road ahead must give way to oncoming traffic with no obstacle on its side of the road.
+
+37. If an automatic transmission vehicle proceeds down a long slope with the gear shift in D (drive), engine braking will not be very effective and the driver will depend on the foot brake too much. This is dangerous, as the brake drums and brake linings will heat up, the vapor lock phenomenon will occur, and the brakes will suddenly fail.
+   Answer: T
+   Explanation: Drivers should shift the gear to L or 2 when driving an automatic transmission vehicle along a long downward slope.
+
+38. When traveling in the main through lane of an expressway, drivers should proceed slightly to the right of the center of the lane because using the white line at the right as a guideline gives the driver a good perspective.
+   Answer: F
+   Explanation: Use the solid white line, not at the right but the left, as a guideline and proceed slightly to the left of the center of the lane.
+
+39. When the signal directly facing traffic is a red light and a yellow arrow, automobiles may proceed in the direction indicated by the arrow.
+   Answer: F
+   Explanation: The yellow arrow signal applies to streetcars only. Automobiles may not proceed.
+
+40. When proceeding straight through an intersection on a two-wheeled vehicle, four-wheeled vehicles ahead may suddenly turn left, so the driver of the two-wheeled vehicle should pay careful attention to the movements of four-wheeled vehicles so as to avoid being hit or cut off.
+   Answer: T
+   Explanation: Two-wheeled vehicles must be very careful because they tend to be overlooked by drivers of four-wheeled vehicles.
+
+41. Throwing rubbish such as cigarette butts, paper scraps, or empty cans out of a vehicle is prohibited, as is putting any part of one's body or any object outside a vehicle while it is moving.
+   Answer: T
+   Explanation: A good driver should not be engaged in actions against public morals or that could be considered dangerous.
+
+42. Actions causing undue noise that can disturb other people, jack-rabbit starts, abrupt acceleration, and racing the engine are not permitted.
+   Answer: T
+   Explanation: Those who drive in such a manner and cause inconvenience to others should refrain from driving.
+
+43. To give a hand signal for turning right, the driver should signal with the right arm from the right side of the vehicle extended straight, parallel to the ground, or with the left arm from the left side of the vehicle with the elbow bent at 90 degrees and hand pointing to the sky. (Except roundabout.)
+   Answer: T
+   Explanation: These are the correct hand signals when turning right, moving into the lane to the right, or making a U-turn.
+
+44. When the vehicle ahead is attempting to overtake another automobile, a driver may overtake that vehicle if there is sufficient space for overtaking to the right of it and safety can be ascertained.
+   Answer: F
+   Explanation: Double overtaking is prohibited because it is dangerous. Drivers should never attempt it.
+
+45. In congested traffic, a driver may have to enter and stop inside a pedestrian crossing or bicycle crossing.
+   Answer: F
+   Explanation: Vehicles should stop before entering these areas and allow space for pedestrians and bicycles to cross the road.
+
+46. When driving in a location such as the exit of a dugway or tunnel on an expressway, side winds may cause the steering wheel to pull to one side, so drivers must be careful.
+   Answer: T
+   Explanation: Side winds can be particularly strong in such places. Drivers should reduce speed and grip the steering wheel firmly.
+
+47. At night it is difficult to see one's surroundings, so approaching the vehicle ahead as closely as possible to ensure an operative field of vision makes driving easier and safer.
+   Answer: F
+   Explanation: It is dangerous to drive close to the vehicle ahead. Drivers should keep a sufficient distance from the vehicle ahead at night.
+
+48. When traveling on a road where there is a traffic sign as shown in the figure, vehicles must sound their horns when driving at the top of an upward slope, around corners of roads, or at intersections where it is difficult to see ahead. [Figure]
+   Answer: T
+   Explanation: This is a "sounding zone" sign. Vehicles are required to sound their horns when visibility is poor.
+
+49. On roads with three or more lanes for traffic traveling in the same direction, drivers should choose the lane with the lightest traffic and proceed.
+   Answer: F
+   Explanation: Drivers should not choose a vehicular lane depending on traffic volume.
+
+50. When an oncoming vehicle is crossing the centerline to overtake another vehicle, a driver has no choice except to cut in front of a vehicle that is displaying a novice driver sign.
+   Answer: T
+   Explanation: Such an action cannot be helped to avoid a head-on collision.
+
+51. The traffic sign shown in the figure means that vehicles carrying cargo that weighs more than 5,500 kilograms may not proceed. [Figure]
+   Answer: F
+   Explanation: The sign designates that vehicles with a total weight exceeding 5,500 kilograms may not proceed.
+
+52. In conducting daily checks, it is not necessary to go so far as to check the condition of the engine at low speeds and high speeds.
+   Answer: F
+   Explanation: Drivers should check the engine conditions while driving.
+
+53. When a four-wheeled vehicle has overtaken the vehicle ahead and is about to change lanes to the left on a general road, the driver should continue forward until the passed vehicle becomes visible in the rearview mirror and then change lanes.
+   Answer: T
+   Explanation: Drivers should drive forward sufficiently and change lanes to avoid impeding the progress of the overtaken vehicle.
+
+54. Correct driving posture enables reliable driving performance and reduces fatigue, so drivers should not relax their driving posture by tilting their body or driving with their elbow resting on the window ledge.
+   Answer: T
+   Explanation: It is important to maintain a posture that allows the driver to correctly operate the steering wheel or pedals in case of an emergency.
+
+55. The pavement markings A, B, and C shown in the figure all designate right turn routes at an intersection. [Figure]
+   Answer: T
+   Explanation: Drivers should follow the arrow when making a right turn at an intersection with one of these markings.
+
+56. In the main through lanes of national expressways, the maximum speed limit for all regular motor vehicles is 100 km/h.
+   Answer: F
+   Explanation: The maximum speed limit for three-wheeled vehicles and towing vehicles is 80 km/h.
+
+57. Before proceeding through a railway crossing, the driver should bring the vehicle to a complete stop just before the railway crossing and check the areas to the left and right to ensure it is safe to proceed. In addition, the driver should check for traffic congestion on the other side of the railway crossing, and if the vehicle's progress may be halted while still inside the crossing, the vehicle must not enter the railway crossing.
+   Answer: T
+   Explanation: Vehicles should avoid stopping inside the railway crossing in order to prevent accidents.
+
+58. If forcefully depressing the brake pedal in a vehicle with hydraulic brakes feels squishy, as if one were stepping on a sponge, there is air in the brake fluid and the brakes will not work properly.
+   Answer: T
+   Explanation: The resistance to depression of a brake pedal that is functioning normally should feel strong when the pedal is forcefully depressed.
+
+59. Before passing a school bus or kindergarten bus that is stopping to let children on or off, the driver must come to a complete stop behind the bus and check for safety.
+   Answer: F
+   Explanation: A driver does not need to stop but must slow down in preparation for children who might run into the street.
+
+60. When carrying cargo in a truck and one person required to observe the cargo is riding in the cargo bed, permission from the chief of police is not required.
+   Answer: T
+   Explanation: Only the absolutely essential number of people can ride in the cargo bed without obtaining a permit from the police chief if it is for the purpose of observing cargo.
+
+61. Where there is a side strip as shown in the figure, a vehicle may enter the side strip to stop and park if there will be 0.75 meters or more of space on the left side of the vehicle. [Figure]
+   Answer: F
+   Explanation: The figure designates a no parking or stopping side strip that vehicles may not enter to park or stop.
+
+62. Causing a traffic accident places serious burdens, such as economic loss and psychological pain, on not only the person who caused the accident but also his or her family.
+   Answer: T
+   Explanation: Administrative, civil, and criminal obligations place a heavy burden on family members as well.
+
+63. On general roads where no maximum speed limit is indicated by traffic signs or pavement markings, the maximum speed limit for regular motor vehicles with an engine displacement of 660 cc is 60 km/h.
+   Answer: T
+   Explanation: The maximum permitted speed on general roads is 60 km/h for all automobiles regardless of their engine displacements.
+
+64. Vehicles do not need to slow down along a steep upward slope, but must slow down along a steep downward slope.
+   Answer: T
+   Explanation: Vehicles must slow down along a steep downward slope where they are accelerated and the brakes do not work effectively.
+
+65. When a vehicle with a structure and apparatus for towing is towing a vehicle with a structure and apparatus for being towed that has a gross weight of 750 kg, a towing license is required.
+   Answer: F
+   Explanation: A towing license is required when the gross weight of the vehicle being towed is over 750 kg, but not when it is 750 kg.
+
+66. When a lane is designated by a pavement marking as shown in the figure, automobiles other than local buses may not proceed except when turning left or right, or when unavoidably forced to due to construction, etc. (This does not apply to special light equipment.) [Figure]
+   Answer: T
+   Explanation: General vehicles may not use the lane, in principle, to ensure the smooth progress of local buses.
+
+67. If a police officer is making the hand signal for "stop" at an intersection, vehicles should stop one meter before the police officer.
+   Answer: F
+   Explanation: Drivers should stop immediately before the intersection.
+
+68. Even at the same distance, small vehicles appear closer and large vehicles appear further away than they actually are. Even traveling at the same speed, objects appear faster at night than during the day.
+   Answer: F
+   Explanation: Drivers tend to feel that small vehicles are further away, large vehicles are closer, and speed is slower at night than during the day.
+
+69. There are many dangerous places on busy urban roads at night, so drivers should always use the high beams and pay careful attention to what is ahead as they proceed.
+   Answer: F
+   Explanation: Drivers should switch the headlight to low beams to avoid disturbing other traffic.
+
+70. On a road where there is a traffic sign as shown in the figure, regular passenger vehicles and large-size trucks must not drive at a speed exceeding 40 km/h. [Figure]
+   Answer: T
+   Explanation: On roads where a speed limit is indicated by signs, vehicles must not exceed that regulated speed limit. (General mopeds must not exceed a speed of 30 km/h.)
+
+71. Even if there is danger of a head-on collision, vehicles must not leave the road.
+   Answer: F
+   Explanation: One should not hesitate to leave the road to avoid a head-on collision as long as it is safe.
+
+72. When stopping or parking on a road when there is neither a sidewalk nor a side strip, vehicles must leave 0.5 meters or more of space on the left side of the vehicle for pedestrians to pass through.
+   Answer: F
+   Explanation: Align the vehicle with the left edge of the road to leave a wide space on the right side of the vehicle.
+
+73. When riding a large-size or regular motorcycle, drivers should place the arch of their foot on the step, keep the soles of their feet roughly flat, point their toes straight forward, and press their knees against the fuel tank.
+   Answer: T
+   Explanation: This is a safe, ideal driving posture to keep balance.
+
+74. The traffic sign shown in the figure prohibits right turns for large-size trucks, specified medium trucks, and special heavy equipment, so other vehicles may turn right. [Figure]
+   Answer: F
+   Explanation: Any trucks with a maximum load of 2 tons or more may not execute a right turn.
+
+75. When an emergency vehicle is entering or leaving the main through lane, other vehicles must not obstruct its progress.
+   Answer: T
+   Explanation: Drivers should not obstruct the progress of emergency vehicles in any place.
+
+76. Drinking alcohol causes one's sense of judgment and alertness to diminish and one's ability to drive deteriorates, so people must not drive after drinking alcohol, however little they drink.
+   Answer: T
+   Explanation: Driving when intoxicated is the most dangerous. One must not drive a vehicle after drinking alcohol.
+
+77. When turning a curve while riding a two-wheeled vehicle, the rider should tilt the vehicle body outward.
+   Answer: F
+   Explanation: A two-wheeled vehicle can turn the curve by tilting toward the inside due to centrifugal force.
+
+78. The traffic sign shown in the figure indicates that traffic will converge ahead, which means that vehicles may enter from the left ahead, so drivers must proceed with due caution. [Figure]
+   Answer: T
+   Explanation: Drivers should not overlook traffic signs and follow them for traffic safety.
+
+79. When making a U-turn, drivers should signal 30 meters before reaching the point where the U-turn will be made. (Except roundabout.)
+   Answer: T
+   Explanation: As the point where the U-turn will be made can be identified, a signal should be given 30 meters before it.
+
+80. When waiting at a traffic signal and the signal changes from red to green, other vehicles or remaining pedestrians may ignore the light and attempt to proceed aggressively, so drivers must carefully check for safety before proceeding.
+   Answer: T
+   Explanation: Vehicles must not proceed unless it is safe, even if the signal turns green.
+
+81. The effectiveness of brakes may deteriorate just after passing through a deep puddle of water, so it is necessary to test the brakes' effectiveness.
+   Answer: T
+   Explanation: Drivers should take precautions because water included in the brake drum decreases the effectiveness of the brakes.
+
+82. When a pedestrian or bicycle is crossing or is about to cross at a pedestrian crossing or bicycle crossing, vehicles must stop before entering the pedestrian crossing or bicycle crossing (behind the stop line if one exists) and allow the pedestrian or bicycle to cross the road.
+   Answer: T
+   Explanation: Pedestrian crossings and bicycle crossings must be safe for pedestrians and bicycles.
+
+83. On parts of national expressways where main through lanes traveling in opposite directions are not separated by a physical divider, the maximum speed limit is the same as on general roads.
+   Answer: T
+   Explanation: The speed limit is the same as on general roads because it is a dangerous place where there is no physical divider.
+
+84. There is no need to slow down when driving past a safety zone where no people are present.
+   Answer: T
+   Explanation: The driver must slow down only when pedestrians are present.
+
+85. When traveling around a curve as shown in the figure, centrifugal force operates in the direction of B. [Figure]
+   Answer: F
+   Explanation: Centrifugal force is the force that makes objects move outwards.
+
+86. If there is an accident in which no people were injured and only property was damaged, it is not necessary to report the accident to the police if the drivers involved can reach an agreement.
+   Answer: F
+   Explanation: Drivers must report to the police whether it is an accident resulting in bodily harm or property damage.
+
+87. When taking a drive, drivers can make the best use of time by driving as necessary according to conditions rather than making a detailed plan.
+   Answer: F
+   Explanation: Drivers should plan driving routes and the location of rest stops beforehand to make the trip safely and with time to spare.
+
+88. Large automobiles have larger blind spots than small automobiles, and trucks have larger blind spots than passenger vehicles. When these vehicles are loaded with cargo, that cargo affects blind spots.
+   Answer: T
+   Explanation: Drivers should fully understand the blind spots of their own vehicle before driving it.
+
+89. When passing an oncoming vehicle near a pedestrian crossing at night, even if no pedestrians can be seen crossing, pedestrians near the center of the road sometimes cannot be seen by the lights of one's own vehicle and the lights of the oncoming vehicle. Therefore, just in case, drivers should decrease speed before proceeding.
+   Answer: T
+   Explanation: This is an action for safety that considers the disappearing phenomenon.
+
+90. When traveling at high speed, the higher the center of gravity of the vehicle's cargo, the greater the driving stability.
+   Answer: F
+   Explanation: This is dangerous because the vehicle would tend to flip over if the center of gravity is high and its balance tends to be lost while driving at a high speed.
+
+------------------------------------------------------------
+DANGER PREDICTION PROBLEMS (4)
+(2 points each - all three statements must be correct)
+------------------------------------------------------------
+
+Problem 1. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) The vehicle approaching from the right may not yield the road to me, so before I get near I'll reduce speed so that I can stop at any time.
+       Answer: T
+   (2) If the vehicle approaching from the right comes out it could be dangerous, so I'll switch my headlights up and down several times to warn the other driver that my vehicle is getting near and reduce speed.
+       Answer: T
+   (3) The vehicle approaching from the right might come out without noticing my vehicle, so I'll drive at a speed at which I can stop at any time.
+       Answer: T
+   Explanation: The driver should pay attention to vehicles that might proceed without noticing the motorcycle.
+
+Problem 2. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) There may be pedestrians on the pedestrian crossing on the other side of the parked truck, so after I pass by its side, I'll come to a stop before proceeding in front of it.
+       Answer: T
+   (2) The door of the truck might open suddenly, so I'll leave sufficient space to its side and proceed at a speed at which I can stop at any time, and after I pass it, I'll come to a stop before proceeding in front of it.
+       Answer: T
+   (3) I want to pass by the side of the truck while there are no oncoming vehicles, so I'll accelerate and proceed.
+       Answer: F
+   Explanation: The driver should stop before passing the stopped vehicle and check for safety.
+
+Problem 3. You are driving along at 60 km/h. When merging into the main through lane of an expressway, what kinds of things should you be careful of?
+   (1) There is an opening between vehicles in the main through lane just to the right, so I'll merge right away so as not to miss this opportunity.
+       Answer: F
+   (2) A vehicle is approaching from behind in the main through lane, so I'll adjust my speed so that I can merge behind it.
+       Answer: T
+   (3) There might be a vehicle in the blind spot of my mirror, so I'll check for safety with my own eyes and then merge.
+       Answer: T
+   Explanation: The driver should accelerate sufficiently in the acceleration lane and merge smoothly.
+
+Problem 4. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) The pedestrians on the left might cross in front of my vehicle to reach the safety zone, so I'll reduce speed so that I can stop at any time and watch how they move.
+       Answer: T
+   (2) There are pedestrians in the safety zone and I don't know whether they'll cross the road, so I'll proceed at a speed at which I can stop at any time.
+       Answer: T
+   (3) There are pedestrians in the safety zone, but it doesn't seem that they will cross the road, so I'll keep driving at this speed.
+       Answer: F
+   Explanation: The driver should slow down in preparation for pedestrians who might cross the road from or to the safety zone.
+
+Problem 5. You are driving along at 40 km/h. What kinds of things should you be careful of?
+   (1) I might not be able to see conditions ahead because of the dust cloud stirred up by the truck, so I'll reduce speed.
+       Answer: T
+   (2) I'll drive as closely as possible to the left side of the road to maintain the distance between my vehicle and the truck.
+       Answer: F
+   (3) The dust cloud won't have any particular effect on my vehicle, so I'll keep driving at this speed.
+       Answer: F
+   Explanation: The driver should take precautions as the dust cloud may reduce visibility ahead.
+
