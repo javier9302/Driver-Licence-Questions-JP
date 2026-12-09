@@ -1,0 +1,90 @@
+1|F|Centrifugal force is proportional to the square of speed. When speed increases three times, its centrifugal force increase nine times.
+2|F|The left sign designates the start while the middle and the right signs designate the end of the traffic regulation.
+3|T|A driver should not rely on his or her intuition but check the speedometer.
+4|F|Driving special heavy equipment with a large vehicle license is not allowed.
+5|T|One should avoid applying the brakes too frequently. It is too late when bubbles occur in the brake fluid (vapor lock).
+6|T|The left marking designates the end of the traffic regulations. In this case it means the end of the prohibition on U-turns.
+7|F|The driver must still bring the vehicle to a complete stop and check for safety before proceeding.
+8|T|Road surface conditions and worn tires strongly influence the stopping distance.
+9|F|In order to make a right turn from a one-way street, a driver should initially approach the right edge of the road.
+10|T|Bicycles may not proceed because it is a side strip for pedestrians.
+11|F|The distance to and speed of two-wheeled vehicles tend to be misjudged because they are small in size.
+12|T|It is the responsibility of the driver to take precautions to prevent splashing mud or water on others as the vehicle passes.
+13|F|The person at the wheel of the vehicle being towed must hold a license that qualifies him or her to drive that type of vehicle.
+14|T|Overtaking is dangerous. One should avoid overtaking if there is even a little uncertainty.
+15|F|Regular vehicles in heavy traffic may not use the lane because traffic congestion may prevent them from immediately leaving the lane if a local bus approaches.
+16|F|Vehicles may cross the yellow line to change lanes and yield the road to an approaching emergency vehicle.
+17|F|The vehicle on the wider street has right of way. (If the cross street is the same width, the vehicle may not obstruct the progress of the streetcar.)
+18|F|It is necessary to check the level of battery fluid because it decreases due to natural evaporation.
+19|T|A driver should check these areas before getting into a vehicle because they become blind spots once the driver gets inside.
+20|F|Overtaking in tunnels is only prohibited when there are no vehicular lanes.
+21|F|Stopping or parking is not permitted in this area during business hours. One should not stop even to let passengers get in and out of the vehicle.
+22|T|If functioning normally, the brake pedal will not become lower even when it is depressed strongly.
+23|T|The vehicle would not be stable unless the center of gravity is low and evenly balanced in the middle of the vehicle.
+24|F|Maximum permitted cargo height is 3.8 meters from the ground, not from the cargo bed.
+25|T|These areas are all extremely dangerous places. Overtaking is prohibited in these areas because it requires acceleration.
+26|T|The sign designates that vehicles may park up to 60 minutes between 8:00 a.m. and 8:00 p.m.
+27|T|Turning on a signal is to signal an action. The driver should stop the signal immediately after completing the action.
+28|T|Drivers should overtake in a manner not to disturb other traffic flows.
+29|T|Applying the brakes in a rush would be dangerous because the steering wheel is swerved further.
+30|T|They are signs to designate "closed to all vehicles" and "no entry for vehicles" respectively, expressing the same meaning for all vehicles moving in the direction facing the signs.
+31|T|Drivers should check the effect of medication. (Cold medicines tend to cause drowsiness.)
+32|F|It is not enough to rest once every 4 hours because driving on expressways causes tired eyes and psychological fatigue.
+33|F|Maintain a sufficient distance between vehicles and pay attention to the brake lights of the vehicles ahead while driving.
+34|T|Drivers should not accelerate or overtake because a pedestrian crossing, etc. is ahead.
+35|T|Depressing the brake pedal causes the vehicle's brake lights to light up, serving as a signal.
+36|F|Drivers must place an emergency warning reflector device to the rear of the stopped automobile on expressways.
+37|F|When traffic signal Ⓐ is green, it is not necessary to wait until traffic signal Ⓑ turns green.
+38|F|It is better to wear light clothing that will not impair the ability to control the vehicle.
+39|T|This is necessary because the reaction distance or braking distance may be increased.
+40|T|Drivers of four-wheeled vehicles tend to disregard two-wheeled vehicles with small bodies.
+41|T|Drivers should start signaling three seconds before changing lanes and move gradually and avoid suddenly turning the steering wheel.
+42|F|Drivers must pass, in principle, on the right side of a vehicle when overtaking it.
+43|F|One should drive at a lower speed at night than during the day because it tends to take more time to detect pedestrians and bicycles.
+44|T|The seating capacity and loading restrictions are designated for the purpose of driving safety and stability.
+45|F|Accidents are not caused intentionally. Drivers should prepare for emergencies and purchase optional insurance.
+46|T|A moped may use, in principle, the same method as automobiles to execute right turns at an intersection where there are two lanes in each direction.
+47|T|This is within the seating capacity since three children under 12 years of age are counted as two adults.
+48|T|Drivers must prepare themselves for unexpected behavior by understanding the characteristics of children.
+49|F|The driver should turn the steering wheel to the right because it is necessary to turn it to the direction where the wheels slip sideways.
+50|T|The sign designates that vehicles can only turn left (proceeding straight and turning right are prohibited).
+51|F|Parking and stopping are prohibited on a steep uphill slope, too.
+52|T|Exhaust gas is harmful. Vehicles emitting excessive smoke are not properly serviced.
+53|T|It is best to use a hand signal as well to clarify the meaning of a signal.
+54|F|Vehicle Ⓐ is on the main through lane with the right of way. Vehicle Ⓑ must not impede the progress of vehicle Ⓐ.
+55|T|Checking these items is necessary because they may cause flat tires or influence the braking distance.
+56|T|This is an important precaution item when driving automatic transmission vehicles.
+57|T|It is necessary that action be taken in order to prevent accidents at a railway crossing.
+58|T|Vehicles must stop immediately before the sidewalk or side strip regardless of the presence of pedestrians.
+59|F|The novice driver sign must be affixed to both the front and rear of the vehicle.
+60|F|The vehicle on the cliff side is in more danger. It should stop initially and allow the oncoming traffic to pass.
+61|T|The yellow centerline indicates the same meaning whether there are one or two lines. Entering the right-hand part of the road for the purpose of overtaking is prohibited.
+62|T|The maximum speed on general roads is 60 km/h for both large passenger vehicles and large-size trucks.
+63|F|Drivers should obey the hand signals of police officers or traffic wardens.
+64|T|Drivers should become aware of their own personality and habits in order to drive safely.
+65|T|Drivers should pay extra care not to collide head-on with oncoming traffic.
+66|F|Drivers don't have to slow down unless pedestrians are present.
+67|T|This kind of prediction creates composure for driving operations.
+68|F|Drivers must report accidents to the police. Otherwise, insurance may not be claimed because the necessary written traffic accident testimony is not obtained.
+69|T|Drivers should effectively utilize the headlights at night or when visibility is poor.
+70|T|At an intersection between roads with three lanes in each direction, mopeds should use the two-step method to execute a right turn. They may not proceed in the direction indicated by the arrow.
+71|T|This phenomenon may cause tires to burst. One should pay particular attention to the tire pressure.
+72|T|The sign designates the end of a "no parking zone," so vehicles may park on the far side.
+73|F|Eyesight also deteriorates due to dazzle when entering a bright place from a dark place.
+74|T|Vehicles should move to the right side to give way to the emergency vehicle if moving to the left could impede its progress.
+75|T|There is little information available at night, but the brake lights of vehicles ahead can provide information.
+76|F|Only designated vehicles or vehicles that obtain permission from the chief of police may proceed.
+77|T|It is necessary to anticipate reckless drivers while driving.
+78|T|This is an important measure and it is the drivers' responsibility to prevent follow-on accidents.
+79|T|Drivers who present a danger to others or disturb them should refrain from driving.
+80|F|There are differences in actions to take when riding double, such as drivers needing to make the same movement as their passenger.
+81|T|It is necessary to maintain balance with one's body and the vehicle in unity while proceeding.
+82|T|These are basic precautions when driving on snow-covered roads. A dangerous situation may arise if they are not observed.
+83|F|A driver must stop immediately before a pedestrian crossing, not slow down.
+84|T|The maximum speed for large-size trucks and specified medium trucks is 90 km/h.
+85|F|A rider should press the knees against the fuel tank with the toes facing forward.
+86|T|It is safer to reduce speed before proceeding in bad conditions.
+87|T|Drivers should avoid disturbing people living alongside the road, and think from other people's viewpoint.
+88|T|This is an effective way to prevent sliding or flipping over.
+89|T|The signboard indicates "left turn permitted," so vehicles may turn left while watching out for surrounding traffic.
+90|F|The marking designates that vehicles on the cross street at the upcoming intersection have the right of way.

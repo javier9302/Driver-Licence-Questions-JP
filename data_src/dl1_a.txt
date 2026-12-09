@@ -1,0 +1,90 @@
+1|F|New drivers (licensed for less than one year) are required to display the novice driver sign regardless of their confidence.
+2|F|Drivers should use mainly engine braking and apply the foot brake as an auxiliary.
+3|T|Park the car in a place where it doesn't impede the progress of other vehicles.
+4|T|Drivers should consider pedestrians while driving.
+5|T|This marking designates a "no stopping zone" where vehicles must not stop.
+6|T|It is a crime to permit driving when intoxicated.
+7|T|This amount of distance between vehicles is required when considering the stopping distance.
+8|T|In multilane roads general mopeds, in principle, use the two-step right turn method for safety.
+9|F|Vehicles may proceed at a low speed when passing a safety zone.
+10|T|They must travel in the leftmost lane, in principle.
+11|F|The use of a child seat is required on the rear seat as well.
+12|T|This is a law of nature (law of physics). One must be fully aware of it when driving on a curved road.
+13|F|Drivers should give way to the overtaking vehicle by moving over to the left as much as possible.
+14|F|Drivers should slow down before the curve and accelerate at the end of the curve.
+15|T|A slow speed would result in less damage and increase the possibility of avoiding the collision.
+16|F|The driver of a four-wheeled vehicle might overlook a two-wheeled vehicle.
+17|F|Only vehicles with a total aboveground height of up to 3.3 meters may proceed.
+18|F|Neither parking nor stopping a vehicle is allowed in tunnels with and without vehicular lanes.
+19|T|Drivers must fully understand the characteristics of elderly people and children and prepare for an unexpected incident.
+20|T|In order to avoid traffic accidents, it is better to clearly express that the vehicle is broken down.
+21|F|The hazard lights, parking lights, or tail lamps are not necessary when an emergency reflector device is positioned.
+22|T|The vehicle owner should be responsible for automobile use.
+23|T|In a no overtaking zone, vehicles must not change lanes in order to overtake automobiles or mopeds.
+24|T|The hand signal to be used when reversing is specified as an arm movement.
+25|T|Drivers should allow more distance between vehicles, taking gravity influence (acceleration) into consideration.
+26|T|This is one of the characteristics of automatic transmission vehicles. Be sure to apply the brakes when the vehicle is stopped.
+27|F|Overtaking or passing is not prohibited, but one must not pass too close to or cut in front of the vehicle.
+28|F|The meaning of the police officer's hand signal is the same as that of the red light but not the same as the arrow signal.
+29|F|The driver is included in the seating capacity.
+30|F|The side strip or shoulder of an expressway must not be used as a resting place.
+31|F|The sign designates a bicycle path or a dedicated road for bicycles.
+32|F|Cargo may be loaded on the seats unless it obstructs driving.
+33|T|Many traffic accidents occur at intersections. Careful attention is necessary when proceeding through intersections.
+34|T|Those who are not aware of their responsibilities in potential accidents are not qualified as a driver.
+35|T|This is permitted as an exception to the general left-side drive rule.
+36|T|Traffic signs and pavement markings inform drivers of speed, how to proceed, and other details in an easy-to-understand manner.
+37|T|Sudden braking during high speed driving is dangerous because the vehicle loses control.
+38|F|Light vehicles may not proceed because it is a side strip for pedestrians.
+39|T|Drivers of two-wheeled vehicles should try to widen their field of vision.
+40|T|This constitutes driving without a valid license because the suspended license is temporarily invalid.
+41|F|One should move his or her gaze slightly to the left so as not to be dazzled by the lights.
+42|F|One should avoid moving too close to the vehicle ahead and change lanes slowly.
+43|F|It is permissible to cross the road when executing a left turn in order to enter or leave a location facing the left side.
+44|F|Slouching too far forward is dangerous because the viewing field becomes narrow.
+45|T|Confirmation is necessary when proceeding through a multilane railway crossing.
+46|F|The driver must proceed as the traffic sign designates (on the left side).
+47|F|Wave shaped ripples on the tire are called the standing wave phenomenon.
+48|T|Both slowing down and stopping are the same signal with the arm extending diagonally downward from vehicle.
+49|F|The steering wheel will pull to the right because it is pulled to the side with a lower pressure tire.
+50|T|Considering the influence of fatigue, driving for two consecutive hours or longer should be avoided.
+51|F|Vehicles approaching from the left have right of way, so vehicle Ⓑ may not obstruct the progress of vehicle Ⓐ.
+52|F|Drivers should avoid approaching the shoulder because it becomes loose and might crumble on a rainy day.
+53|F|Parking is prohibited within 1 meter of a fire alarm.
+54|F|Automobiles must approach the center of the road when not driving on a one-way street.
+55|F|Vehicles must stop. Slowing down is not an option.
+56|T|The traffic sign shows that the road is closed to passenger vehicles with a capacity of 11 passengers or more.
+57|T|Drivers are allowed to park when loading or unloading cargo and the driver is immediately available to drive.
+58|F|The personal parking place must be within 2 km.
+59|T|As dangerous overtaking is prohibited, giving up the attempt to overtake is right for safety reasons.
+60|T|This is a warning sign to indicate that there is a danger of animals appearing suddenly on the road.
+61|T|One should not put up with drowsiness but should relieve drowsiness before resuming driving.
+62|F|General mopeds may not proceed either.
+63|T|It is safer to leave the vehicle and wait somewhere else because there is a danger of a collision with a parked vehicle.
+64|T|The signboard is used to indicate that the signal is placed for the smooth flow of bus traffic.
+65|T|The horn can be used when needed to avoid danger.
+66|T|The reaction distance has nothing to do with worn tires because the brakes don't start to operate at the reaction distance.
+67|F|A permit must be obtained because the total length extends beyond more than 1/10th of the length behind the automobile.
+68|F|They indicate the next inspection timing (year, month).
+69|T|Fatigue and its effects are most evident in the eyes because of their heavy usage while driving.
+70|T|The purpose of headlights is not only to maintain the range of vision but also to warn other drivers of the presence of a vehicle.
+71|F|Vehicles executing right turns must not obstruct the progress of oncoming straight-through traffic and vehicles executing left turns.
+72|F|Vehicles should stop immediately before the intersection, not immediately before the traffic signal.
+73|F|Any vehicles that cannot satisfy the minimum speed limit are allowed to use it.
+74|T|This is a sign designating motor vehicles only, and is placed on a national expressway or a motorway.
+75|T|The kinetic energy at the time of a collision is proportional to the square of its speed. 1/2 x 1/2 = 1/4.
+76|F|There should be room to pull it further. Otherwise the brake doesn't operate well.
+77|F|This sign warns of falling rocks.
+78|T|Drivers should be aware of reaction time while driving so as to react safely should danger arise.
+79|T|Corners are dangerous locations where drivers must not overtake others and must slow down.
+80|T|Vehicles must let the emergency vehicle proceed in any direction at an intersection.
+81|F|One must keep them in the vehicle while driving.
+82|T|A two-wheeled vehicle tends to be overlooked in the blind spot of the rearview mirror of a four-wheeled vehicle.
+83|T|Sudden operations are dangerous and should be avoided, particularly on bad road surfaces.
+84|F|Vehicle Ⓐ doesn't have to slow down because it has the right of way.
+85|F|The leakage of coolant or oil is a mechanical breakdown that requires repair.
+86|F|Automobiles and mopeds may not enter the side strip or the sidewalk.
+87|T|One should respect the state of the traffic and try to drive in an orderly manner.
+88|T|The distance to and speed of two-wheeled vehicles tend to be misjudged because they are small in size.
+89|T|It would be dangerous to not drive at a lower speed because the bright area radiated by the headlights is limited.
+90|T|Consider nuisances to other traffic and safety for pulling out next time when parking in a garage.

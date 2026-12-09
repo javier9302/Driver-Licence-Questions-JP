@@ -1,0 +1,90 @@
+1|F|Start signaling three seconds before changing lanes.
+2|T|The marking indicates that vehicles must not park, but may stop.
+3|T|First-class license holders can drive a taxi or chauffeured vehicle if this is to return the vehicle and does not involve carrying passengers.
+4|T|Heights up to 2.5 meters are allowed because the body of regular motor vehicles with a total engine displacement of 660 cc or less is small.
+5|F|On a dry road surface, the front wheel brakes should be applied forcefully, and on a slippery road surface, the rear wheel brakes should be applied forcefully.
+6|F|The marking designates no parking or stopping side strips, but specified small mopeds and light vehicles may proceed on this part of the road.
+7|F|A two-wheeled vehicle is not allowed to use sidewalks and pedestrian crossings unless it is pushed by hand with its engine turned off.
+8|T|Moving suddenly from the left lane for a right turn is dangerous not only for oneself but also for other traffic.
+9|T|It is dangerous to stop on an expressway due to a mechanical breakdown. Drivers must carry out a thorough vehicle inspection before traveling on an expressway.
+10|F|The no stopping zone pavement marking is a regulatory marking.
+11|T|This is an important precaution for starting the engine of an automatic transmission vehicle.
+12|T|This is not a "no overtaking" sign. Vehicles may overtake the vehicle in front provided that they do not enter the right side of the road.
+13|F|The lender of vehicles may also be held accountable.
+14|F|Overtaking is prohibited within 30 meters before a pedestrian crossing or bicycle crossing, but not after one.
+15|F|When yielding the road to emergency vehicles, drivers do not need to follow the designated lanes.
+16|F|Drivers must stop behind the streetcar and wait unless the space between their vehicle and the streetcar is 1.5 meters or more.
+17|T|Drivers should activate the reversing lights by shifting into reverse gear or signal when intending to reverse.
+18|T|For the traffic proceeding towards the front or back of the police officer, this hand signal has the same meaning as a red light.
+19|T|It is best to perform this method at a railway crossing after notifying train drivers.
+20|T|The centerline may not be located in the physical center of the road, or the position of the centerline may change depending on the time of day.
+21|T|These are basic measures and a driver's duty when an accident occurs.
+22|T|Inexperienced beginner riders driving a regular motorcycle while carrying a second passenger is extremely dangerous and is prohibited.
+23|F|Three children under 12 years of age are counted as two adults to calculate seating capacity.
+24|T|It is impossible to drive without sight. Sight is the most important of all human senses when driving.
+25|T|In a location not near an intersection, vehicles may yield the road to approaching emergency vehicles by moving to the left side of the road.
+26|F|The wider street has the right of way, so the general moped may proceed through the intersection before the regular motor vehicle.
+27|F|The braking effect is greater in low gears.
+28|T|If the road surface is wet or the vehicle's tires are worn, the braking distance may increase due to less friction.
+29|F|Pulling the hand brake may be effective.
+30|T|Since the stopping distance becomes greater as the speed increases, drivers must be aware of the stopping distance.
+31|F|In addition to putting out an emergency warning reflector device the driver must turn on the hazard lights, etc.
+32|T|They are pedestrian walkways, so even drivers whose vehicles are permitted to drive there must slow down and exercise special care regarding pedestrians.
+33|T|Neither parking nor stopping a vehicle is allowed in this location because it is very dangerous.
+34|F|This marking designates a bicycle crossing lane.
+35|F|This action is dangerous and may result in further skidding. The driver should avoid pressing the brake pedal forcefully.
+36|F|This situation would be dangerous if one vehicle tried to be first to pass it. The vehicle with an obstacle on its side of the road ahead must give way to oncoming traffic with no obstacle on its side of the road.
+37|T|Drivers should shift the gear to L or 2 when driving an automatic transmission vehicle along a long downward slope.
+38|F|Use the solid white line, not at the right but the left, as a guideline and proceed slightly to the left of the center of the lane.
+39|F|The yellow arrow signal applies to streetcars only. Automobiles may not proceed.
+40|T|Two-wheeled vehicles must be very careful because they tend to be overlooked by drivers of four-wheeled vehicles.
+41|T|A good driver should not be engaged in actions against public morals or that could be considered dangerous.
+42|T|Those who drive in such a manner and cause inconvenience to others should refrain from driving.
+43|T|These are the correct hand signals when turning right, moving into the lane to the right, or making a U-turn.
+44|F|Double overtaking is prohibited because it is dangerous. Drivers should never attempt it.
+45|F|Vehicles should stop before entering these areas and allow space for pedestrians and bicycles to cross the road.
+46|T|Side winds can be particularly strong in such places. Drivers should reduce speed and grip the steering wheel firmly.
+47|F|It is dangerous to drive close to the vehicle ahead. Drivers should keep a sufficient distance from the vehicle ahead at night.
+48|T|This is a "sounding zone" sign. Vehicles are required to sound their horns when visibility is poor.
+49|F|Drivers should not choose a vehicular lane depending on traffic volume.
+50|T|Such an action cannot be helped to avoid a head-on collision.
+51|F|The sign designates that vehicles with a total weight exceeding 5,500 kilograms may not proceed.
+52|F|Drivers should check the engine conditions while driving.
+53|T|Drivers should drive forward sufficiently and change lanes to avoid impeding the progress of the overtaken vehicle.
+54|T|It is important to maintain a posture that allows the driver to correctly operate the steering wheel or pedals in case of an emergency.
+55|T|Drivers should follow the arrow when making a right turn at an intersection with one of these markings.
+56|F|The maximum speed limit for three-wheeled vehicles and towing vehicles is 80 km/h.
+57|T|Vehicles should avoid stopping inside the railway crossing in order to prevent accidents.
+58|T|The resistance to depression of a brake pedal that is functioning normally should feel strong when the pedal is forcefully depressed.
+59|F|A driver does not need to stop but must slow down in preparation for children who might run into the street.
+60|T|Only the absolutely essential number of people can ride in the cargo bed without obtaining a permit from the police chief if it is for the purpose of observing cargo.
+61|F|The figure designates a no parking or stopping side strip that vehicles may not enter to park or stop.
+62|T|Administrative, civil, and criminal obligations place a heavy burden on family members as well.
+63|T|The maximum permitted speed on general roads is 60 km/h for all automobiles regardless of their engine displacements.
+64|T|Vehicles must slow down along a steep downward slope where they are accelerated and the brakes do not work effectively.
+65|F|A towing license is required when the gross weight of the vehicle being towed is over 750 kg, but not when it is 750 kg.
+66|T|General vehicles may not use the lane, in principle, to ensure the smooth progress of local buses.
+67|F|Drivers should stop immediately before the intersection.
+68|F|Drivers tend to feel that small vehicles are further away, large vehicles are closer, and speed is slower at night than during the day.
+69|F|Drivers should switch the headlight to low beams to avoid disturbing other traffic.
+70|T|On roads where a speed limit is indicated by signs, vehicles must not exceed that regulated speed limit. (General mopeds must not exceed a speed of 30 km/h.)
+71|F|One should not hesitate to leave the road to avoid a head-on collision as long as it is safe.
+72|F|Align the vehicle with the left edge of the road to leave a wide space on the right side of the vehicle.
+73|T|This is a safe, ideal driving posture to keep balance.
+74|F|Any trucks with a maximum load of 2 tons or more may not execute a right turn.
+75|T|Drivers should not obstruct the progress of emergency vehicles in any place.
+76|T|Driving when intoxicated is the most dangerous. One must not drive a vehicle after drinking alcohol.
+77|F|A two-wheeled vehicle can turn the curve by tilting toward the inside due to centrifugal force.
+78|T|Drivers should not overlook traffic signs and follow them for traffic safety.
+79|T|As the point where the U-turn will be made can be identified, a signal should be given 30 meters before it.
+80|T|Vehicles must not proceed unless it is safe, even if the signal turns green.
+81|T|Drivers should take precautions because water included in the brake drum decreases the effectiveness of the brakes.
+82|T|Pedestrian crossings and bicycle crossings must be safe for pedestrians and bicycles.
+83|T|The speed limit is the same as on general roads because it is a dangerous place where there is no physical divider.
+84|T|The driver must slow down only when pedestrians are present.
+85|F|Centrifugal force is the force that makes objects move outwards.
+86|F|Drivers must report to the police whether it is an accident resulting in bodily harm or property damage.
+87|F|Drivers should plan driving routes and the location of rest stops beforehand to make the trip safely and with time to spare.
+88|T|Drivers should fully understand the blind spots of their own vehicle before driving it.
+89|T|This is an action for safety that considers the disappearing phenomenon.
+90|F|This is dangerous because the vehicle would tend to flip over if the center of gravity is high and its balance tends to be lost while driving at a high speed.

@@ -1,0 +1,90 @@
+1|T|This is a sign to designate a dedicated road for regular bicycles, etc. and pedestrians, etc. Access by regular bicycles is permitted.
+2|T|Lane usage is designated for safe and smooth traffic.
+3|F|It has a relationship to braking distance but not to reaction distance.
+4|T|Vehicles should not obstruct the progress of a local bus to ensure its smooth operation.
+5|T|The marking gives drivers advance information that a pedestrian crossing or bicycle crossing is ahead in order to attract their attention.
+6|T|It is possible to recognize people earlier by finding their head across the roof or their legs under the vehicle.
+7|F|It is dangerous to reduce speed too much in the main through lane. Reduce speed sufficiently after entering the deceleration lane.
+8|T|This is permitted when one yields the road to approaching emergency vehicles or the road is under construction, etc.
+9|F|It is driving etiquette that the vehicle going downhill gives way to the vehicle going uphill because the former can proceed more easily than the latter.
+10|F|This action has the same meaning as a red light for traffic approaching the front or back of the police officer.
+11|T|The driver should not carelessly pass the side of vehicles stopped in congested traffic.
+12|F|The sign does not only indicate a push-button type.
+13|T|It is better to start out with a smaller vehicle even if the driver is confident of their physical strength.
+14|T|Drivers must fully understand their driving characteristics before driving large vehicles.
+15|F|Attach a white cloth not a red cloth.
+16|F|The driver should change the angle of their headlights to point down so as not to be too bright for the driver of the vehicle ahead.
+17|F|The braking distance increases when the vehicle is loaded with heavy cargo because of its large inertia force.
+18|F|The sign designates that vehicles may not park unless they leave an open space of 6 meters or more to the right of the vehicle.
+19|T|Drivers should not appropriate roads for their personal use. Doing so also causes trouble to other traffic.
+20|F|Reversing is also prohibited regardless of distance.
+21|T|Invisibility is the most dangerous factor when driving. Pay the utmost attention to safety.
+22|T|Vehicles may not proceed between 7:00 a.m. and 9:00 a.m. but may proceed if it is 8:00 p.m.
+23|T|A moped should inform other traffic early of the two-step right turn.
+24|F|The chain requires a proper amount of slack.
+25|T|Vehicles may enter the side strip to stop or park only if it is wide enough to leave 0.75 meters or more space.
+26|F|Vehicle A may overtake vehicle B if it is safe because the road they are traveling on has right of way.
+27|F|It is safer and easier to drive on the ruts made by previous vehicles.
+28|T|Brake effectiveness and engine performances are also checked during driving.
+29|T|Hastiness and impatience deprive the driver of calmness, leading to accidents.
+30|F|Specified small mopeds and light vehicles may also turn left.
+31|F|Drivers should try to train their eyes on a point as far away as possible to detect potential danger as soon as possible.
+32|T|Cargo may be loaded up to the length of the vehicle + 2/10 of the length of the vehicle.
+33|T|It is necessary to be considerate so as not to cause trouble to vehicles driving behind.
+34|T|Drivers must be responsible for the safety of passengers.
+35|F|Vehicles must stop immediately before the sidewalk or side strip even if there are no pedestrians.
+36|T|The faster one drives, the more difficult it is to see close objects.
+37|F|Vehicles must not change lanes from B into A, but may change lanes from A to B.
+38|T|Overtaking is not prohibited along steep upward slopes because some vehicles are not able to maintain the required speed.
+39|T|The appropriate time to signal a left or right turn is designated to be 30 meters before reaching the point identified to make the turn.
+40|T|The engine oil level must not be too high or too low.
+41|T|Inappropriate usage tends to delay reaction to danger and may cause accidents.
+42|F|A vehicle must not force a pedestrian to sense danger but stop to give way to him or her.
+43|F|It is necessary to signal a lane change because the driver is changing lanes to the right.
+44|F|The driver must ensure that there is a safe passing clearance in order not to hit the side of the vehicle to be overtaken.
+45|F|One must not drive vehicles with such dangerous malfunctions until they are repaired.
+46|F|Vehicles must stop to ensure safety even if the visibility is good.
+47|T|General mopeds must not exceed the maximum speed designated for their vehicle types in the Road Traffic Law Enforcement Ordinance, even if the indicated speed limit is 50 km/h.
+48|T|No persons other than a driver may ride a general moped.
+49|T|Extra care must be taken because they might not be aware of the vehicles.
+50|F|Light vehicles may also execute a left turn when the green arrow points to the left.
+51|F|Vehicles should follow the arrow and slow down inside the center of the intersection and then proceed.
+52|T|Vehicles are subject to double overtaking, excluding general mopeds.
+53|T|Vehicles should not change lanes unnecessarily for safe and smooth traffic flow.
+54|F|Automatic transmission vehicles cannot move by using the starter motor.
+55|T|The main through lanes refer to the lanes of an expressway in which traffic normally flows and overtakes.
+56|T|One should drive considerately from the viewpoint of pedestrians.
+57|T|One should not obey the rules superficially but should ensure safety for oneself.
+58|F|Not only regular motor vehicles but also all automobiles are allowed to drive on streetcar tracks.
+59|F|Even the owner of the garage or related persons may not park in front of a garage.
+60|T|High visibility leads to the protection of two-wheeled vehicle drivers.
+61|F|Regular motorcycles with engine displacement of 125 cc or less may not proceed.
+62|F|Vehicles must pass on the left side when there are rails in the center.
+63|F|A driver's license may be renewed one month prior to the birthday that is prior to the expiration date of the term of validity.
+64|F|Vehicle A may not cross to the right in order to overtake vehicle B unless the width is less than 6 meters (e.g. 5.99 meters or less).
+65|T|The maximum speed on motorways is the same as on general roads when no maximum speed limit is indicated.
+66|F|Passing is also prohibited because passing in these areas is highly dangerous.
+67|T|It is the method used to indicate slowing down or stopping with the left hand.
+68|F|The brake doesn't function well and it is dangerous when there is little space between the pedal and the floorboard.
+69|T|It is better not to drive in these circumstances because the driver cannot concentrate on driving.
+70|T|Vehicles may not cross the yellow centerline to enter the right-hand part of the road for the purpose of overtaking.
+71|F|Driving under such conditions is dangerous and should be avoided even if a person to observe the cargo rides along.
+72|T|Traffic signs are made to be easily identified by shapes and colors.
+73|T|Stopping and parking are prohibited to avoid congestion or accidents around railroad crossings.
+74|F|Mopeds also need to be covered by insurance.
+75|T|Stopping and parking on the road at night is dangerous. Display something conspicuous, when stopping or parking.
+76|T|This is a useful method for passing around a curve readily and safely.
+77|F|Driving in reverse is not prohibited.
+78|F|The maximum speed limit for regular motor vehicles is 100 km/h (excluding three-wheeled vehicles and towing vehicles).
+79|F|Passing too close to or cutting in front of a vehicle displaying a learner driver sign is also prohibited.
+80|T|If a driver stares at the lights, he or she will be dazzled and blinded. So it is advisable to move one's gaze to the left ahead.
+81|F|Drivers should wear clothing that reduces the exposure of their skin even if it is in the heat of summer in order to minimize injuries in case they fall off the vehicle.
+82|T|For traffic proceeding parallel to the police officer's outstretched arms, this action has the same meaning as a green light, and for traffic proceeding toward the front or back of the police officer, it has the same meaning as a red light.
+83|F|This sign designates a bicycle crossing.
+84|T|Drivers should perform maintenance checks in order to reduce emission of harmful gases as much as possible.
+85|F|Driving on long or steep downward slopes would be dangerous unless the position of the gear shift is in L or 2.
+86|F|The driver is not forced to drive at a high speed. If dangerous, he or she may even drive below the minimum speed.
+87|T|The numerical value can be calculated from the physical formula.
+88|T|Drivers should leave their vehicle ready to be moved immediately if it impedes the progress of emergency vehicles.
+89|T|Drivers should not superficially obey the rules, but should proactively ensure safety.
+90|T|The driver must display something highly visible to other traffic approaching at a high speed.
